@@ -1,0 +1,160 @@
+::1 in 00000001 umwandeln::
+  [markdown]Die Zahl **1** ist als Binärzahl{
+  =00000001 #Richtig! denn 2<sup>0</sup>^ \= 1
+  ~00000010 #Schreibe 1 als Summe von Zweierpotenzen:2<sup>0</sup>^ \= 1
+  ~00000011 #Schreibe 1 als Summe von Zweierpotenzen:2<sup>0</sup>^ \= 1
+  ~00000101 #Schreibe 1 als Summe von Zweierpotenzen:2<sup>0</sup>^ \= 1
+  }
+
+::255 in 11111111 umwandeln::
+  [markdown]Die Zahl **255** ist als Binärzahl{
+  =11111111 #Richtig! denn 2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
+  ~01000000 #Schreibe 255 als Summe von Zweierpotenzen:2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
+  ~00011111 #Schreibe 255 als Summe von Zweierpotenzen:2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
+  ~00011101 #Schreibe 255 als Summe von Zweierpotenzen:2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
+  }
+
+::23 in 00010111 umwandeln::
+  [markdown]Die Zahl **23** ist als Binärzahl{
+  =00010111 #Richtig! denn 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 2 + 1 \= 23
+  ~00010101 #Schreibe 23 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 2 + 1 \= 23
+  ~00010010 #Schreibe 23 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 2 + 1 \= 23
+  ~00011101 #Schreibe 23 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 2 + 1 \= 23
+  }
+
+::16 in 00010000 umwandeln::
+  [markdown]Die Zahl **16** ist als Binärzahl{
+  =00010000 #Richtig! denn 2<sup>4</sup>^ \= 16
+  ~00001111 #Schreibe 16 als Summe von Zweierpotenzen:2<sup>4</sup>^ \= 16
+  ~00010010 #Schreibe 16 als Summe von Zweierpotenzen:2<sup>4</sup>^ \= 16
+  ~00010011 #Schreibe 16 als Summe von Zweierpotenzen:2<sup>4</sup>^ \= 16
+  }
+
+::10 in 00001010 umwandeln::
+  [markdown]Die Zahl **10** ist als Binärzahl{
+  =00001010 #Richtig! denn 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
+  ~00001000 #Schreibe 10 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
+  ~00001101 #Schreibe 10 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
+  ~00000110 #Schreibe 10 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
+  }
+
+::28 in 00011100 umwandeln::
+  [markdown]Die Zahl **28** ist als Binärzahl{
+  =00011100 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ \= 16 + 8 + 4 \= 28
+  ~00011011 #Schreibe 28 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ \= 16 + 8 + 4 \= 28
+  ~00011101 #Schreibe 28 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ \= 16 + 8 + 4 \= 28
+  ~00011110 #Schreibe 28 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ \= 16 + 8 + 4 \= 28
+  }
+
+::14 in 00001110 umwandeln::
+  [markdown]Die Zahl **14** ist als Binärzahl{
+  =00001110 #Richtig! denn 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 8 + 4 + 2 \= 14
+  ~00010000 #Schreibe 14 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 8 + 4 + 2 \= 14
+  ~00010001 #Schreibe 14 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 8 + 4 + 2 \= 14
+  ~00010011 #Schreibe 14 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 8 + 4 + 2 \= 14
+  }
+
+::2 in 00000010 umwandeln::
+  [markdown]Die Zahl **2** ist als Binärzahl{
+  =00000010 #Richtig! denn 2<sup>1</sup>^ \= 2
+  ~00000011 #Schreibe 2 als Summe von Zweierpotenzen:2<sup>1</sup>^ \= 2
+  ~00000101 #Schreibe 2 als Summe von Zweierpotenzen:2<sup>1</sup>^ \= 2
+  ~00000111 #Schreibe 2 als Summe von Zweierpotenzen:2<sup>1</sup>^ \= 2
+  }
+
+::12 in 00001100 umwandeln::
+  [markdown]Die Zahl **12** ist als Binärzahl{
+  =00001100 #Richtig! denn 2<sup>3</sup>^ + 2<sup>2</sup>^ \= 8 + 4 \= 12
+  ~00001101 #Schreibe 12 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ \= 8 + 4 \= 12
+  ~00001010 #Schreibe 12 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ \= 8 + 4 \= 12
+  ~00001001 #Schreibe 12 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ \= 8 + 4 \= 12
+  }
+
+::19 in 00010011 umwandeln::
+  [markdown]Die Zahl **19** ist als Binärzahl{
+  =00010011 #Richtig! denn 2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
+  ~00010100 #Schreibe 19 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
+  ~00010001 #Schreibe 19 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
+  ~00010000 #Schreibe 19 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
+  }
+
+::4 in 00000100 umwandeln::
+  [markdown]Die Zahl **4** ist als Binärzahl{
+  =00000100 #Richtig! denn 2<sup>2</sup>^ \= 4
+  ~00000111 #Schreibe 4 als Summe von Zweierpotenzen:2<sup>2</sup>^ \= 4
+  ~00001000 #Schreibe 4 als Summe von Zweierpotenzen:2<sup>2</sup>^ \= 4
+  ~00001100 #Schreibe 4 als Summe von Zweierpotenzen:2<sup>2</sup>^ \= 4
+  }
+
+::17 in 00010001 umwandeln::
+  [markdown]Die Zahl **17** ist als Binärzahl{
+  =00010001 #Richtig! denn 2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
+  ~00010100 #Schreibe 17 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
+  ~00001110 #Schreibe 17 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
+  ~00001101 #Schreibe 17 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
+  }
+
+::18 in 00010010 umwandeln::
+  [markdown]Die Zahl **18** ist als Binärzahl{
+  =00010010 #Richtig! denn 2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
+  ~00010011 #Schreibe 18 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
+  ~00010000 #Schreibe 18 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
+  ~00010100 #Schreibe 18 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
+  }
+
+::5 in 00000101 umwandeln::
+  [markdown]Die Zahl **5** ist als Binärzahl{
+  =00000101 #Richtig! denn 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 4 + 1 \= 5
+  ~00000100 #Schreibe 5 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>0</sup>^ \= 4 + 1 \= 5
+  ~00000110 #Schreibe 5 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>0</sup>^ \= 4 + 1 \= 5
+  ~00000111 #Schreibe 5 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>0</sup>^ \= 4 + 1 \= 5
+  }
+
+::26 in 00011010 umwandeln::
+  [markdown]Die Zahl **26** ist als Binärzahl{
+  =00011010 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 2 \= 26
+  ~00011011 #Schreibe 26 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 2 \= 26
+  ~00011001 #Schreibe 26 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 2 \= 26
+  ~00011101 #Schreibe 26 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 2 \= 26
+  }
+
+::6 in 00000110 umwandeln::
+  [markdown]Die Zahl **6** ist als Binärzahl{
+  =00000110 #Richtig! denn 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 4 + 2 \= 6
+  ~00000111 #Schreibe 6 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>1</sup>^ \= 4 + 2 \= 6
+  ~00000101 #Schreibe 6 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>1</sup>^ \= 4 + 2 \= 6
+  ~00000100 #Schreibe 6 als Summe von Zweierpotenzen:2<sup>2</sup>^ + 2<sup>1</sup>^ \= 4 + 2 \= 6
+  }
+
+::128 in 10000000 umwandeln::
+  [markdown]Die Zahl **128** ist als Binärzahl{
+  =10000000 #Richtig! denn 2<sup>7</sup>^ \= 128
+  ~01000000 #Schreibe 128 als Summe von Zweierpotenzen:2<sup>7</sup>^ \= 128
+  ~00011111 #Schreibe 128 als Summe von Zweierpotenzen:2<sup>7</sup>^ \= 128
+  ~00011110 #Schreibe 128 als Summe von Zweierpotenzen:2<sup>7</sup>^ \= 128
+  }
+
+::22 in 00010110 umwandeln::
+  [markdown]Die Zahl **22** ist als Binärzahl{
+  =00010110 #Richtig! denn 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
+  ~00010111 #Schreibe 22 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
+  ~00011001 #Schreibe 22 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
+  ~00011011 #Schreibe 22 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
+  }
+
+::30 in 00011110 umwandeln::
+  [markdown]Die Zahl **30** ist als Binärzahl{
+  =00011110 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
+  ~00011101 #Schreibe 30 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
+  ~00011111 #Schreibe 30 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
+  ~00011100 #Schreibe 30 als Summe von Zweierpotenzen:2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
+  }
+
+::15 in 00001111 umwandeln::
+  [markdown]Die Zahl **15** ist als Binärzahl{
+  =00001111 #Richtig! denn 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
+  ~00010001 #Schreibe 15 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
+  ~00010011 #Schreibe 15 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
+  ~00001011 #Schreibe 15 als Summe von Zweierpotenzen:2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
+  }
+
