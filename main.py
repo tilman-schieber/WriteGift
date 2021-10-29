@@ -6,6 +6,11 @@
 from string import Template
 from random import seed,sample,randint
 from sampler import biased_sample
+from radix import nary,width
+
+binary8bit = lambda i : width(nary(i,2),8)
+
+
 
 
 ############################################################
@@ -31,7 +36,7 @@ def explain_binary(n):
   return ret
 
 # Ausgabedatei öffnen
-with open("bin2dec.gift", "w") as out:
+with open("gift/bin2dec.gift", "w") as out:
   seed()
   tbin2dec=Template("""::$bin in $t umwandeln::
   [markdown]Die Binärzahl **$bin** entspricht der Dezimalzahl{
@@ -57,7 +62,7 @@ with open("bin2dec.gift", "w") as out:
 ############################################################
 #### dec2bin: Umwandeln von Dezimal in Binärzahlen
 ############################################################
-with open("dec2bin.gift", "w") as out:
+with open("gift/dec2bin.gift", "w") as out:
   tdec2bin=Template("""::$dec in $t umwandeln::
   [markdown]Die Zahl **$dec** ist als Binärzahl{
   =$t #$t_exp
@@ -79,7 +84,7 @@ with open("dec2bin.gift", "w") as out:
 #### hex2bin: Umwandeln von Hexadezimal in Binärzahlen
 ############################################################
 
-with open("hex2bin.gift", "w") as out:
+with open("gift/hex2bin.gift", "w") as out:
   thex2bin=Template("""::$hex in $t umwandeln::
   [markdown]Die Hexadezimalzahl **$hex** ist als Binärzahl{
   =$t
@@ -114,7 +119,7 @@ with open("hex2bin.gift", "w") as out:
 #### binaddition: Addition zweier Binärzahlen
 ############################################################
 
-with open("binaddition.gift", "w") as out:
+with open("gift/binaddition.gift", "w") as out:
   tbinadd=Template("""::$a + $b \= $t::
   [html]Addiere die zwei Binärzahlen <samp>$a</samp> und <samp>$b</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
@@ -141,7 +146,7 @@ with open("binaddition.gift", "w") as out:
 #### complement: negative Zahlen als Zweierkomplement
 ############################################################
 
-with open("complement.gift", "w") as out:
+with open("gift/complement.gift", "w") as out:
   tcomplement=Template("""::$neg im Zweierkomplement als $t darstellen::
   [markdown]Wie stellt man die negative Zahl **$neg** im 8-bit Zweierkomplement dar?{
   =$t #$t_exp
@@ -160,3 +165,18 @@ with open("complement.gift", "w") as out:
     exp=f'Die positive Binärzahl {-neg} stellt man als {bin_str(-neg)} dar. Das Zweierkomplement davon ist {bin_str(t)}'
     out.write(tcomplement.substitute(neg=neg, t=bin_str(t), f1=f[0], f2=f[1], f3=f[2], t_exp='Ja. '+exp, f_exp='Falsch: '+exp))
     out.write('\n\n')
+
+###########################################################
+#### multibase: Verschiedene Zahlensysteme
+############################################################
+
+with open("gift/multibase.gift", "w") as out:
+  tmultibase=Template("""::$neg im Zweierkomplement als $t darstellen::
+  [markdown]Wie stellt man die negative Zahl **$neg** im 8-bit Zweierkomplement dar?{
+  =$t  
+  ~$f1 
+  ~$f2 
+  ~$f3 
+  }""")
+
+  tf = lambda b: '=' if b else '~'
