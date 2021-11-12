@@ -1,280 +1,280 @@
-::10101011 + 00000011 \= 10101110::
-  [html]Addiere die zwei Binärzahlen <samp>10101011</samp> und <samp>00000011</samp><br>
+::00110111 + 01011110 \= 10010101::
+  [html]Addiere die zwei Binärzahlen <samp>00110111</samp> und <samp>01011110</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10101011
-  00000011</pre>
-  {=10101110}
-
-::01101110 + 01010101 \= 11000011::
-  [html]Addiere die zwei Binärzahlen <samp>01101110</samp> und <samp>01010101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01101110
-  01010101</pre>
-  {=11000011}
-
-::00101110 + 11000101 \= 11110011::
-  [html]Addiere die zwei Binärzahlen <samp>00101110</samp> und <samp>11000101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00101110
-  11000101</pre>
-  {=11110011}
-
-::00110110 + 00011011 \= 01010001::
-  [html]Addiere die zwei Binärzahlen <samp>00110110</samp> und <samp>00011011</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00110110
-  00011011</pre>
-  {=01010001}
-
-::00001000 + 01101111 \= 01110111::
-  [html]Addiere die zwei Binärzahlen <samp>00001000</samp> und <samp>01101111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00001000
-  01101111</pre>
-  {=01110111}
-
-::00111100 + 00110111 \= 01110011::
-  [html]Addiere die zwei Binärzahlen <samp>00111100</samp> und <samp>00110111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00111100
-  00110111</pre>
-  {=01110011}
-
-::10101011 + 00010111 \= 11000010::
-  [html]Addiere die zwei Binärzahlen <samp>10101011</samp> und <samp>00010111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10101011
-  00010111</pre>
-  {=11000010}
-
-::01100101 + 00000101 \= 01101010::
-  [html]Addiere die zwei Binärzahlen <samp>01100101</samp> und <samp>00000101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01100101
-  00000101</pre>
-  {=01101010}
-
-::00110010 + 01100111 \= 10011001::
-  [html]Addiere die zwei Binärzahlen <samp>00110010</samp> und <samp>01100111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00110010
-  01100111</pre>
-  {=10011001}
-
-::01111000 + 01110011 \= 11101011::
-  [html]Addiere die zwei Binärzahlen <samp>01111000</samp> und <samp>01110011</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01111000
-  01110011</pre>
-  {=11101011}
-
-::00010011 + 00110101 \= 01001000::
-  [html]Addiere die zwei Binärzahlen <samp>00010011</samp> und <samp>00110101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00010011
-  00110101</pre>
-  {=01001000}
-
-::01011101 + 00100110 \= 10000011::
-  [html]Addiere die zwei Binärzahlen <samp>01011101</samp> und <samp>00100110</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01011101
-  00100110</pre>
-  {=10000011}
-
-::10011101 + 00011110 \= 10111011::
-  [html]Addiere die zwei Binärzahlen <samp>10011101</samp> und <samp>00011110</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10011101
-  00011110</pre>
-  {=10111011}
-
-::00101111 + 01110000 \= 10011111::
-  [html]Addiere die zwei Binärzahlen <samp>00101111</samp> und <samp>01110000</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00101111
-  01110000</pre>
-  {=10011111}
-
-::01111100 + 01101010 \= 11100110::
-  [html]Addiere die zwei Binärzahlen <samp>01111100</samp> und <samp>01101010</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01111100
-  01101010</pre>
-  {=11100110}
-
-::00001001 + 01111011 \= 10000100::
-  [html]Addiere die zwei Binärzahlen <samp>00001001</samp> und <samp>01111011</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00001001
-  01111011</pre>
-  {=10000100}
-
-::00101011 + 10110111 \= 11100010::
-  [html]Addiere die zwei Binärzahlen <samp>00101011</samp> und <samp>10110111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00101011
-  10110111</pre>
-  {=11100010}
-
-::11000001 + 00001111 \= 11010000::
-  [html]Addiere die zwei Binärzahlen <samp>11000001</samp> und <samp>00001111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>11000001
-  00001111</pre>
-  {=11010000}
-
-::00101111 + 01110010 \= 10100001::
-  [html]Addiere die zwei Binärzahlen <samp>00101111</samp> und <samp>01110010</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00101111
-  01110010</pre>
-  {=10100001}
-
-::01011100 + 00110111 \= 10010011::
-  [html]Addiere die zwei Binärzahlen <samp>01011100</samp> und <samp>00110111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01011100
-  00110111</pre>
-  {=10010011}
-
-::01100100 + 01111001 \= 11011101::
-  [html]Addiere die zwei Binärzahlen <samp>01100100</samp> und <samp>01111001</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01100100
-  01111001</pre>
-  {=11011101}
-
-::00000011 + 10010011 \= 10010110::
-  [html]Addiere die zwei Binärzahlen <samp>00000011</samp> und <samp>10010011</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00000011
-  10010011</pre>
-  {=10010110}
-
-::01011000 + 10001101 \= 11100101::
-  [html]Addiere die zwei Binärzahlen <samp>01011000</samp> und <samp>10001101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01011000
-  10001101</pre>
-  {=11100101}
-
-::10001101 + 00011110 \= 10101011::
-  [html]Addiere die zwei Binärzahlen <samp>10001101</samp> und <samp>00011110</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10001101
-  00011110</pre>
-  {=10101011}
-
-::00110100 + 10111001 \= 11101101::
-  [html]Addiere die zwei Binärzahlen <samp>00110100</samp> und <samp>10111001</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00110100
-  10111001</pre>
-  {=11101101}
-
-::01001011 + 10001101 \= 11011000::
-  [html]Addiere die zwei Binärzahlen <samp>01001011</samp> und <samp>10001101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01001011
-  10001101</pre>
-  {=11011000}
-
-::00111101 + 10110101 \= 11110010::
-  [html]Addiere die zwei Binärzahlen <samp>00111101</samp> und <samp>10110101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00111101
-  10110101</pre>
-  {=11110010}
-
-::00000001 + 01110001 \= 01110010::
-  [html]Addiere die zwei Binärzahlen <samp>00000001</samp> und <samp>01110001</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00000001
-  01110001</pre>
-  {=01110010}
-
-::01110101 + 01101010 \= 11011111::
-  [html]Addiere die zwei Binärzahlen <samp>01110101</samp> und <samp>01101010</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01110101
-  01101010</pre>
-  {=11011111}
-
-::01000011 + 00100001 \= 01100100::
-  [html]Addiere die zwei Binärzahlen <samp>01000011</samp> und <samp>00100001</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01000011
-  00100001</pre>
-  {=01100100}
-
-::00010111 + 01100101 \= 01111100::
-  [html]Addiere die zwei Binärzahlen <samp>00010111</samp> und <samp>01100101</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00010111
-  01100101</pre>
-  {=01111100}
-
-::10011100 + 00111110 \= 11011010::
-  [html]Addiere die zwei Binärzahlen <samp>10011100</samp> und <samp>00111110</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10011100
-  00111110</pre>
-  {=11011010}
-
-::01011011 + 01110111 \= 11010010::
-  [html]Addiere die zwei Binärzahlen <samp>01011011</samp> und <samp>01110111</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01011011
-  01110111</pre>
-  {=11010010}
-
-::01100011 + 00110010 \= 10010101::
-  [html]Addiere die zwei Binärzahlen <samp>01100011</samp> und <samp>00110010</samp><br>
-  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01100011
-  00110010</pre>
+  <pre>00110111
+  01011110</pre>
   {=10010101}
 
-::00101101 + 00101000 \= 01010101::
-  [html]Addiere die zwei Binärzahlen <samp>00101101</samp> und <samp>00101000</samp><br>
+::00100111 + 10011001 \= 11000000::
+  [html]Addiere die zwei Binärzahlen <samp>00100111</samp> und <samp>10011001</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00101101
-  00101000</pre>
-  {=01010101}
+  <pre>00100111
+  10011001</pre>
+  {=11000000}
 
-::01111101 + 00000011 \= 10000000::
-  [html]Addiere die zwei Binärzahlen <samp>01111101</samp> und <samp>00000011</samp><br>
+::00010100 + 01010001 \= 01100101::
+  [html]Addiere die zwei Binärzahlen <samp>00010100</samp> und <samp>01010001</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01111101
-  00000011</pre>
-  {=10000000}
+  <pre>00010100
+  01010001</pre>
+  {=01100101}
 
-::01001011 + 10001110 \= 11011001::
-  [html]Addiere die zwei Binärzahlen <samp>01001011</samp> und <samp>10001110</samp><br>
+::11001010 + 00011100 \= 11100110::
+  [html]Addiere die zwei Binärzahlen <samp>11001010</samp> und <samp>00011100</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>01001011
-  10001110</pre>
-  {=11011001}
+  <pre>11001010
+  00011100</pre>
+  {=11100110}
 
-::00110000 + 01100111 \= 10010111::
-  [html]Addiere die zwei Binärzahlen <samp>00110000</samp> und <samp>01100111</samp><br>
+::10001011 + 00001100 \= 10010111::
+  [html]Addiere die zwei Binärzahlen <samp>10001011</samp> und <samp>00001100</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>00110000
-  01100111</pre>
+  <pre>10001011
+  00001100</pre>
   {=10010111}
 
-::10110001 + 00101011 \= 11011100::
-  [html]Addiere die zwei Binärzahlen <samp>10110001</samp> und <samp>00101011</samp><br>
+::00101001 + 01001111 \= 01111000::
+  [html]Addiere die zwei Binärzahlen <samp>00101001</samp> und <samp>01001111</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10110001
-  00101011</pre>
-  {=11011100}
+  <pre>00101001
+  01001111</pre>
+  {=01111000}
 
-::10101000 + 01001100 \= 11110100::
-  [html]Addiere die zwei Binärzahlen <samp>10101000</samp> und <samp>01001100</samp><br>
+::01011110 + 01111101 \= 11011011::
+  [html]Addiere die zwei Binärzahlen <samp>01011110</samp> und <samp>01111101</samp><br>
   schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
-  <pre>10101000
-  01001100</pre>
-  {=11110100}
+  <pre>01011110
+  01111101</pre>
+  {=11011011}
+
+::00000111 + 01111111 \= 10000110::
+  [html]Addiere die zwei Binärzahlen <samp>00000111</samp> und <samp>01111111</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00000111
+  01111111</pre>
+  {=10000110}
+
+::01001010 + 01100010 \= 10101100::
+  [html]Addiere die zwei Binärzahlen <samp>01001010</samp> und <samp>01100010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01001010
+  01100010</pre>
+  {=10101100}
+
+::00110111 + 00101000 \= 01011111::
+  [html]Addiere die zwei Binärzahlen <samp>00110111</samp> und <samp>00101000</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00110111
+  00101000</pre>
+  {=01011111}
+
+::00110111 + 00100010 \= 01011001::
+  [html]Addiere die zwei Binärzahlen <samp>00110111</samp> und <samp>00100010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00110111
+  00100010</pre>
+  {=01011001}
+
+::00111000 + 00111101 \= 01110101::
+  [html]Addiere die zwei Binärzahlen <samp>00111000</samp> und <samp>00111101</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00111000
+  00111101</pre>
+  {=01110101}
+
+::00101110 + 10000011 \= 10110001::
+  [html]Addiere die zwei Binärzahlen <samp>00101110</samp> und <samp>10000011</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00101110
+  10000011</pre>
+  {=10110001}
+
+::01001010 + 01010001 \= 10011011::
+  [html]Addiere die zwei Binärzahlen <samp>01001010</samp> und <samp>01010001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01001010
+  01010001</pre>
+  {=10011011}
+
+::01000101 + 10101001 \= 11101110::
+  [html]Addiere die zwei Binärzahlen <samp>01000101</samp> und <samp>10101001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01000101
+  10101001</pre>
+  {=11101110}
+
+::10001010 + 00000111 \= 10010001::
+  [html]Addiere die zwei Binärzahlen <samp>10001010</samp> und <samp>00000111</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>10001010
+  00000111</pre>
+  {=10010001}
+
+::00111111 + 01111011 \= 10111010::
+  [html]Addiere die zwei Binärzahlen <samp>00111111</samp> und <samp>01111011</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00111111
+  01111011</pre>
+  {=10111010}
+
+::01010001 + 00000001 \= 01010010::
+  [html]Addiere die zwei Binärzahlen <samp>01010001</samp> und <samp>00000001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01010001
+  00000001</pre>
+  {=01010010}
+
+::01101011 + 00000110 \= 01110001::
+  [html]Addiere die zwei Binärzahlen <samp>01101011</samp> und <samp>00000110</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01101011
+  00000110</pre>
+  {=01110001}
+
+::00101100 + 11000100 \= 11110000::
+  [html]Addiere die zwei Binärzahlen <samp>00101100</samp> und <samp>11000100</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00101100
+  11000100</pre>
+  {=11110000}
+
+::00110001 + 00100101 \= 01010110::
+  [html]Addiere die zwei Binärzahlen <samp>00110001</samp> und <samp>00100101</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00110001
+  00100101</pre>
+  {=01010110}
+
+::10000101 + 00001001 \= 10001110::
+  [html]Addiere die zwei Binärzahlen <samp>10000101</samp> und <samp>00001001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>10000101
+  00001001</pre>
+  {=10001110}
+
+::01101101 + 01110100 \= 11100001::
+  [html]Addiere die zwei Binärzahlen <samp>01101101</samp> und <samp>01110100</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01101101
+  01110100</pre>
+  {=11100001}
+
+::01101111 + 10000111 \= 11110110::
+  [html]Addiere die zwei Binärzahlen <samp>01101111</samp> und <samp>10000111</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01101111
+  10000111</pre>
+  {=11110110}
+
+::01001001 + 01100010 \= 10101011::
+  [html]Addiere die zwei Binärzahlen <samp>01001001</samp> und <samp>01100010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01001001
+  01100010</pre>
+  {=10101011}
+
+::00001011 + 01001101 \= 01011000::
+  [html]Addiere die zwei Binärzahlen <samp>00001011</samp> und <samp>01001101</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00001011
+  01001101</pre>
+  {=01011000}
+
+::01011011 + 01010101 \= 10110000::
+  [html]Addiere die zwei Binärzahlen <samp>01011011</samp> und <samp>01010101</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01011011
+  01010101</pre>
+  {=10110000}
+
+::00110011 + 00100111 \= 01011010::
+  [html]Addiere die zwei Binärzahlen <samp>00110011</samp> und <samp>00100111</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00110011
+  00100111</pre>
+  {=01011010}
+
+::10110000 + 00101101 \= 11011101::
+  [html]Addiere die zwei Binärzahlen <samp>10110000</samp> und <samp>00101101</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>10110000
+  00101101</pre>
+  {=11011101}
+
+::01110100 + 00000110 \= 01111010::
+  [html]Addiere die zwei Binärzahlen <samp>01110100</samp> und <samp>00000110</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01110100
+  00000110</pre>
+  {=01111010}
+
+::01100000 + 00100001 \= 10000001::
+  [html]Addiere die zwei Binärzahlen <samp>01100000</samp> und <samp>00100001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01100000
+  00100001</pre>
+  {=10000001}
+
+::01011111 + 10001010 \= 11101001::
+  [html]Addiere die zwei Binärzahlen <samp>01011111</samp> und <samp>10001010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01011111
+  10001010</pre>
+  {=11101001}
+
+::10010111 + 01010001 \= 11101000::
+  [html]Addiere die zwei Binärzahlen <samp>10010111</samp> und <samp>01010001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>10010111
+  01010001</pre>
+  {=11101000}
+
+::00000111 + 11101010 \= 11110001::
+  [html]Addiere die zwei Binärzahlen <samp>00000111</samp> und <samp>11101010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00000111
+  11101010</pre>
+  {=11110001}
+
+::00011110 + 00100010 \= 01000000::
+  [html]Addiere die zwei Binärzahlen <samp>00011110</samp> und <samp>00100010</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00011110
+  00100010</pre>
+  {=01000000}
+
+::00100000 + 00110100 \= 01010100::
+  [html]Addiere die zwei Binärzahlen <samp>00100000</samp> und <samp>00110100</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00100000
+  00110100</pre>
+  {=01010100}
+
+::00100000 + 00111110 \= 01011110::
+  [html]Addiere die zwei Binärzahlen <samp>00100000</samp> und <samp>00111110</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00100000
+  00111110</pre>
+  {=01011110}
+
+::01010111 + 00100110 \= 01111101::
+  [html]Addiere die zwei Binärzahlen <samp>01010111</samp> und <samp>00100110</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01010111
+  00100110</pre>
+  {=01111101}
+
+::01010110 + 00011001 \= 01101111::
+  [html]Addiere die zwei Binärzahlen <samp>01010110</samp> und <samp>00011001</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>01010110
+  00011001</pre>
+  {=01101111}
+
+::00110101 + 00101100 \= 01100001::
+  [html]Addiere die zwei Binärzahlen <samp>00110101</samp> und <samp>00101100</samp><br>
+  schreibe das Ergebnis als 8-bit Binärzahl (z.B. <samp>00100100</samp>) 
+  <pre>00110101
+  00101100</pre>
+  {=01100001}
 

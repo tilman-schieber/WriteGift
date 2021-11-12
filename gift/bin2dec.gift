@@ -1,160 +1,160 @@
-::00011110 in 30 umwandeln::
-  [markdown]Die Binärzahl **00011110** entspricht der Dezimalzahl{
-  =30 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
-  ~29 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
-  ~28 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
-  ~26 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 8 + 4 + 2 \= 30
-  }
-
-::00010010 in 18 umwandeln::
-  [markdown]Die Binärzahl **00010010** entspricht der Dezimalzahl{
-  =18 #Richtig! denn 2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
-  ~20 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
-  ~15 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
-  ~21 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ \= 16 + 2 \= 18
-  }
-
-::00010011 in 19 umwandeln::
-  [markdown]Die Binärzahl **00010011** entspricht der Dezimalzahl{
-  =19 #Richtig! denn 2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
-  ~18 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
-  ~21 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
-  ~22 #Nein, rechne 2<sup>4</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 2 + 1 \= 19
-  }
-
-::00000001 in 1 umwandeln::
-  [markdown]Die Binärzahl **00000001** entspricht der Dezimalzahl{
-  =1 #Richtig! denn 2<sup>0</sup>^ \= 1
-  ~2 #Nein, rechne 2<sup>0</sup>^ \= 1
-  ~4 #Nein, rechne 2<sup>0</sup>^ \= 1
-  ~9 #Nein, rechne 2<sup>0</sup>^ \= 1
-  }
-
-::00011111 in 31 umwandeln::
-  [markdown]Die Binärzahl **00011111** entspricht der Dezimalzahl{
-  =31 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 8 + 4 + 2 + 1 \= 31
-  ~29 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 8 + 4 + 2 + 1 \= 31
-  ~27 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 8 + 4 + 2 + 1 \= 31
-  ~23 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 16 + 8 + 4 + 2 + 1 \= 31
-  }
-
-::10000000 in 128 umwandeln::
-  [markdown]Die Binärzahl **10000000** entspricht der Dezimalzahl{
-  =128 #Richtig! denn 2<sup>7</sup>^ \= 128
-  ~30 #Nein, rechne 2<sup>7</sup>^ \= 128
-  ~29 #Nein, rechne 2<sup>7</sup>^ \= 128
-  ~27 #Nein, rechne 2<sup>7</sup>^ \= 128
-  }
-
-::00001111 in 15 umwandeln::
-  [markdown]Die Binärzahl **00001111** entspricht der Dezimalzahl{
-  =15 #Richtig! denn 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
-  ~14 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
-  ~17 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
-  ~13 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 2 + 1 \= 15
-  }
-
-::00000010 in 2 umwandeln::
-  [markdown]Die Binärzahl **00000010** entspricht der Dezimalzahl{
-  =2 #Richtig! denn 2<sup>1</sup>^ \= 2
-  ~1 #Nein, rechne 2<sup>1</sup>^ \= 2
-  ~5 #Nein, rechne 2<sup>1</sup>^ \= 2
-  ~6 #Nein, rechne 2<sup>1</sup>^ \= 2
-  }
-
-::00001001 in 9 umwandeln::
-  [markdown]Die Binärzahl **00001001** entspricht der Dezimalzahl{
-  =9 #Richtig! denn 2<sup>3</sup>^ + 2<sup>0</sup>^ \= 8 + 1 \= 9
-  ~10 #Nein, rechne 2<sup>3</sup>^ + 2<sup>0</sup>^ \= 8 + 1 \= 9
-  ~8 #Nein, rechne 2<sup>3</sup>^ + 2<sup>0</sup>^ \= 8 + 1 \= 9
-  ~7 #Nein, rechne 2<sup>3</sup>^ + 2<sup>0</sup>^ \= 8 + 1 \= 9
-  }
-
-::00001000 in 8 umwandeln::
-  [markdown]Die Binärzahl **00001000** entspricht der Dezimalzahl{
-  =8 #Richtig! denn 2<sup>3</sup>^ \= 8
-  ~11 #Nein, rechne 2<sup>3</sup>^ \= 8
-  ~5 #Nein, rechne 2<sup>3</sup>^ \= 8
-  ~12 #Nein, rechne 2<sup>3</sup>^ \= 8
-  }
-
-::00000011 in 3 umwandeln::
-  [markdown]Die Binärzahl **00000011** entspricht der Dezimalzahl{
-  =3 #Richtig! denn 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 2 + 1 \= 3
-  ~2 #Nein, rechne 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 2 + 1 \= 3
-  ~5 #Nein, rechne 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 2 + 1 \= 3
-  ~7 #Nein, rechne 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 2 + 1 \= 3
-  }
-
-::00001010 in 10 umwandeln::
-  [markdown]Die Binärzahl **00001010** entspricht der Dezimalzahl{
-  =10 #Richtig! denn 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
-  ~11 #Nein, rechne 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
-  ~12 #Nein, rechne 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
-  ~8 #Nein, rechne 2<sup>3</sup>^ + 2<sup>1</sup>^ \= 8 + 2 \= 10
+::00001110 in 14 umwandeln::
+  [markdown]Die Binärzahl **00001110** entspricht der Dezimalzahl{
+  =14 #Richtig! denn 2^1 + 2^2 + 2^3 = 14
+  ~13 #Nein, rechne 2^1 + 2^2 + 2^3 = 14
+  ~18 #Nein, rechne 2^1 + 2^2 + 2^3 = 14
+  ~10 #Nein, rechne 2^1 + 2^2 + 2^3 = 14
   }
 
 ::00010001 in 17 umwandeln::
   [markdown]Die Binärzahl **00010001** entspricht der Dezimalzahl{
-  =17 #Richtig! denn 2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
-  ~16 #Nein, rechne 2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
-  ~19 #Nein, rechne 2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
-  ~14 #Nein, rechne 2<sup>4</sup>^ + 2<sup>0</sup>^ \= 16 + 1 \= 17
+  =17 #Richtig! denn 2^0 + 2^4 = 17
+  ~15 #Nein, rechne 2^0 + 2^4 = 17
+  ~20 #Nein, rechne 2^0 + 2^4 = 17
+  ~27 #Nein, rechne 2^0 + 2^4 = 17
   }
 
 ::00010100 in 20 umwandeln::
   [markdown]Die Binärzahl **00010100** entspricht der Dezimalzahl{
-  =20 #Richtig! denn 2<sup>4</sup>^ + 2<sup>2</sup>^ \= 16 + 4 \= 20
-  ~19 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ \= 16 + 4 \= 20
-  ~18 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ \= 16 + 4 \= 20
-  ~22 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ \= 16 + 4 \= 20
+  =20 #Richtig! denn 2^2 + 2^4 = 20
+  ~15 #Nein, rechne 2^2 + 2^4 = 20
+  ~25 #Nein, rechne 2^2 + 2^4 = 20
+  ~26 #Nein, rechne 2^2 + 2^4 = 20
   }
 
-::00011000 in 24 umwandeln::
-  [markdown]Die Binärzahl **00011000** entspricht der Dezimalzahl{
-  =24 #Richtig! denn 2<sup>4</sup>^ + 2<sup>3</sup>^ \= 16 + 8 \= 24
-  ~25 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ \= 16 + 8 \= 24
-  ~27 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ \= 16 + 8 \= 24
-  ~21 #Nein, rechne 2<sup>4</sup>^ + 2<sup>3</sup>^ \= 16 + 8 \= 24
+::00011111 in 31 umwandeln::
+  [markdown]Die Binärzahl **00011111** entspricht der Dezimalzahl{
+  =31 #Richtig! denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4 = 31
+  ~30 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 = 31
+  ~29 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 = 31
+  ~26 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 = 31
   }
 
-::00010110 in 22 umwandeln::
-  [markdown]Die Binärzahl **00010110** entspricht der Dezimalzahl{
-  =22 #Richtig! denn 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
-  ~21 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
-  ~20 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
-  ~24 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ \= 16 + 4 + 2 \= 22
+::00000110 in 6 umwandeln::
+  [markdown]Die Binärzahl **00000110** entspricht der Dezimalzahl{
+  =6 #Richtig! denn 2^1 + 2^2 = 6
+  ~9 #Nein, rechne 2^1 + 2^2 = 6
+  ~3 #Nein, rechne 2^1 + 2^2 = 6
+  ~13 #Nein, rechne 2^1 + 2^2 = 6
   }
 
-::00010000 in 16 umwandeln::
-  [markdown]Die Binärzahl **00010000** entspricht der Dezimalzahl{
-  =16 #Richtig! denn 2<sup>4</sup>^ \= 16
-  ~17 #Nein, rechne 2<sup>4</sup>^ \= 16
-  ~19 #Nein, rechne 2<sup>4</sup>^ \= 16
-  ~13 #Nein, rechne 2<sup>4</sup>^ \= 16
+::00010111 in 23 umwandeln::
+  [markdown]Die Binärzahl **00010111** entspricht der Dezimalzahl{
+  =23 #Richtig! denn 2^0 + 2^1 + 2^2 + 2^4 = 23
+  ~20 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^4 = 23
+  ~19 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^4 = 23
+  ~30 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^4 = 23
+  }
+
+::00000101 in 5 umwandeln::
+  [markdown]Die Binärzahl **00000101** entspricht der Dezimalzahl{
+  =5 #Richtig! denn 2^0 + 2^2 = 5
+  ~6 #Nein, rechne 2^0 + 2^2 = 5
+  ~7 #Nein, rechne 2^0 + 2^2 = 5
+  ~1 #Nein, rechne 2^0 + 2^2 = 5
+  }
+
+::00011010 in 26 umwandeln::
+  [markdown]Die Binärzahl **00011010** entspricht der Dezimalzahl{
+  =26 #Richtig! denn 2^1 + 2^3 + 2^4 = 26
+  ~25 #Nein, rechne 2^1 + 2^3 + 2^4 = 26
+  ~29 #Nein, rechne 2^1 + 2^3 + 2^4 = 26
+  ~16 #Nein, rechne 2^1 + 2^3 + 2^4 = 26
+  }
+
+::00010010 in 18 umwandeln::
+  [markdown]Die Binärzahl **00010010** entspricht der Dezimalzahl{
+  =18 #Richtig! denn 2^1 + 2^4 = 18
+  ~16 #Nein, rechne 2^1 + 2^4 = 18
+  ~13 #Nein, rechne 2^1 + 2^4 = 18
+  ~23 #Nein, rechne 2^1 + 2^4 = 18
+  }
+
+::00011101 in 29 umwandeln::
+  [markdown]Die Binärzahl **00011101** entspricht der Dezimalzahl{
+  =29 #Richtig! denn 2^0 + 2^2 + 2^3 + 2^4 = 29
+  ~30 #Nein, rechne 2^0 + 2^2 + 2^3 + 2^4 = 29
+  ~26 #Nein, rechne 2^0 + 2^2 + 2^3 + 2^4 = 29
+  ~22 #Nein, rechne 2^0 + 2^2 + 2^3 + 2^4 = 29
+  }
+
+::00000011 in 3 umwandeln::
+  [markdown]Die Binärzahl **00000011** entspricht der Dezimalzahl{
+  =3 #Richtig! denn 2^0 + 2^1 = 3
+  ~2 #Nein, rechne 2^0 + 2^1 = 3
+  ~4 #Nein, rechne 2^0 + 2^1 = 3
+  ~1 #Nein, rechne 2^0 + 2^1 = 3
+  }
+
+::00000001 in 1 umwandeln::
+  [markdown]Die Binärzahl **00000001** entspricht der Dezimalzahl{
+  =1 #Richtig! denn 2^0 = 1
+  ~9 #Nein, rechne 2^0 = 1
+  ~10 #Nein, rechne 2^0 = 1
+  ~12 #Nein, rechne 2^0 = 1
+  }
+
+::00001100 in 12 umwandeln::
+  [markdown]Die Binärzahl **00001100** entspricht der Dezimalzahl{
+  =12 #Richtig! denn 2^2 + 2^3 = 12
+  ~14 #Nein, rechne 2^2 + 2^3 = 12
+  ~10 #Nein, rechne 2^2 + 2^3 = 12
+  ~9 #Nein, rechne 2^2 + 2^3 = 12
+  }
+
+::00001011 in 11 umwandeln::
+  [markdown]Die Binärzahl **00001011** entspricht der Dezimalzahl{
+  =11 #Richtig! denn 2^0 + 2^1 + 2^3 = 11
+  ~13 #Nein, rechne 2^0 + 2^1 + 2^3 = 11
+  ~7 #Nein, rechne 2^0 + 2^1 + 2^3 = 11
+  ~4 #Nein, rechne 2^0 + 2^1 + 2^3 = 11
   }
 
 ::11111111 in 255 umwandeln::
   [markdown]Die Binärzahl **11111111** entspricht der Dezimalzahl{
-  =255 #Richtig! denn 2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
-  ~31 #Nein, rechne 2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
-  ~30 #Nein, rechne 2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
-  ~26 #Nein, rechne 2<sup>7</sup>^ + 2<sup>6</sup>^ + 2<sup>5</sup>^ + 2<sup>4</sup>^ + 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>1</sup>^ + 2<sup>0</sup>^ \= 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 \= 255
+  =255 #Richtig! denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 = 255
+  ~30 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 = 255
+  ~29 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 = 255
+  ~28 #Nein, rechne 2^0 + 2^1 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 = 255
   }
 
-::00001101 in 13 umwandeln::
-  [markdown]Die Binärzahl **00001101** entspricht der Dezimalzahl{
-  =13 #Richtig! denn 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 1 \= 13
-  ~14 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 1 \= 13
-  ~15 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 1 \= 13
-  ~10 #Nein, rechne 2<sup>3</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 8 + 4 + 1 \= 13
+::00011100 in 28 umwandeln::
+  [markdown]Die Binärzahl **00011100** entspricht der Dezimalzahl{
+  =28 #Richtig! denn 2^2 + 2^3 + 2^4 = 28
+  ~30 #Nein, rechne 2^2 + 2^3 + 2^4 = 28
+  ~22 #Nein, rechne 2^2 + 2^3 + 2^4 = 28
+  ~20 #Nein, rechne 2^2 + 2^3 + 2^4 = 28
+  }
+
+::00011001 in 25 umwandeln::
+  [markdown]Die Binärzahl **00011001** entspricht der Dezimalzahl{
+  =25 #Richtig! denn 2^0 + 2^3 + 2^4 = 25
+  ~24 #Nein, rechne 2^0 + 2^3 + 2^4 = 25
+  ~22 #Nein, rechne 2^0 + 2^3 + 2^4 = 25
+  ~30 #Nein, rechne 2^0 + 2^3 + 2^4 = 25
   }
 
 ::00010101 in 21 umwandeln::
   [markdown]Die Binärzahl **00010101** entspricht der Dezimalzahl{
-  =21 #Richtig! denn 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 1 \= 21
-  ~20 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 1 \= 21
-  ~23 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 1 \= 21
-  ~24 #Nein, rechne 2<sup>4</sup>^ + 2<sup>2</sup>^ + 2<sup>0</sup>^ \= 16 + 4 + 1 \= 21
+  =21 #Richtig! denn 2^0 + 2^2 + 2^4 = 21
+  ~23 #Nein, rechne 2^0 + 2^2 + 2^4 = 21
+  ~24 #Nein, rechne 2^0 + 2^2 + 2^4 = 21
+  ~18 #Nein, rechne 2^0 + 2^2 + 2^4 = 21
+  }
+
+::00010011 in 19 umwandeln::
+  [markdown]Die Binärzahl **00010011** entspricht der Dezimalzahl{
+  =19 #Richtig! denn 2^0 + 2^1 + 2^4 = 19
+  ~17 #Nein, rechne 2^0 + 2^1 + 2^4 = 19
+  ~24 #Nein, rechne 2^0 + 2^1 + 2^4 = 19
+  ~13 #Nein, rechne 2^0 + 2^1 + 2^4 = 19
+  }
+
+::00010110 in 22 umwandeln::
+  [markdown]Die Binärzahl **00010110** entspricht der Dezimalzahl{
+  =22 #Richtig! denn 2^1 + 2^2 + 2^4 = 22
+  ~21 #Nein, rechne 2^1 + 2^2 + 2^4 = 22
+  ~27 #Nein, rechne 2^1 + 2^2 + 2^4 = 22
+  ~28 #Nein, rechne 2^1 + 2^2 + 2^4 = 22
   }
 
