@@ -1,240 +1,239 @@
-::-116 im Zweierkomplement als 10001100 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-116** im 8-bit Zweierkomplement dar?{
-    =10001100 
-    #Ja. Die positive Binärzahl 116 stellt man als 01110100 dar. Das Zweierkomplement davon ist 10001100
-    ~10001011 
-    #Falsch: Die positive Binärzahl 116 stellt man als 01110100 dar. Das Zweierkomplement davon ist 10001100
-    ~10001110 
-    #Falsch: Die positive Binärzahl 116 stellt man als 01110100 dar. Das Zweierkomplement davon ist 10001100
-    ~10001001 
-    #Falsch: Die positive Binärzahl 116 stellt man als 01110100 dar. Das Zweierkomplement davon ist 10001100
-    }
+::-93 im Zweierkomplement als 10100011 darstellen::
+[markdown]Wie stellt man die negative Zahl **-93** im 8-bit Zweierkomplement dar?{
+=10100011
+#Ja. Die positive Binärzahl 93 stellt man als 01011101 dar. Das Zweierkomplement davon ist 10100011
+~10100100
+#Falsch: Die positive Binärzahl 93 stellt man als 01011101 dar. Das Zweierkomplement davon ist 10100011
+~10100101
+#Falsch: Die positive Binärzahl 93 stellt man als 01011101 dar. Das Zweierkomplement davon ist 10100011
+~10100111
+#Falsch: Die positive Binärzahl 93 stellt man als 01011101 dar. Das Zweierkomplement davon ist 10100011
+}
 
-::-125 im Zweierkomplement als 10000011 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-125** im 8-bit Zweierkomplement dar?{
-    =10000011 
-    #Ja. Die positive Binärzahl 125 stellt man als 01111101 dar. Das Zweierkomplement davon ist 10000011
-    ~10000000 
-    #Falsch: Die positive Binärzahl 125 stellt man als 01111101 dar. Das Zweierkomplement davon ist 10000011
-    ~10000111 
-    #Falsch: Die positive Binärzahl 125 stellt man als 01111101 dar. Das Zweierkomplement davon ist 10000011
-    ~10001101 
-    #Falsch: Die positive Binärzahl 125 stellt man als 01111101 dar. Das Zweierkomplement davon ist 10000011
-    }
+::-31 im Zweierkomplement als 11100001 darstellen::
+[markdown]Wie stellt man die negative Zahl **-31** im 8-bit Zweierkomplement dar?{
+=11100001
+#Ja. Die positive Binärzahl 31 stellt man als 00011111 dar. Das Zweierkomplement davon ist 11100001
+~11011111
+#Falsch: Die positive Binärzahl 31 stellt man als 00011111 dar. Das Zweierkomplement davon ist 11100001
+~11100101
+#Falsch: Die positive Binärzahl 31 stellt man als 00011111 dar. Das Zweierkomplement davon ist 11100001
+~11011101
+#Falsch: Die positive Binärzahl 31 stellt man als 00011111 dar. Das Zweierkomplement davon ist 11100001
+}
 
-::-13 im Zweierkomplement als 11110011 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-13** im 8-bit Zweierkomplement dar?{
-    =11110011 
-    #Ja. Die positive Binärzahl 13 stellt man als 00001101 dar. Das Zweierkomplement davon ist 11110011
-    ~11110101 
-    #Falsch: Die positive Binärzahl 13 stellt man als 00001101 dar. Das Zweierkomplement davon ist 11110011
-    ~11110000 
-    #Falsch: Die positive Binärzahl 13 stellt man als 00001101 dar. Das Zweierkomplement davon ist 11110011
-    ~11110111 
-    #Falsch: Die positive Binärzahl 13 stellt man als 00001101 dar. Das Zweierkomplement davon ist 11110011
-    }
+::-51 im Zweierkomplement als 11001101 darstellen::
+[markdown]Wie stellt man die negative Zahl **-51** im 8-bit Zweierkomplement dar?{
+=11001101
+#Ja. Die positive Binärzahl 51 stellt man als 00110011 dar. Das Zweierkomplement davon ist 11001101
+~11001111
+#Falsch: Die positive Binärzahl 51 stellt man als 00110011 dar. Das Zweierkomplement davon ist 11001101
+~11001010
+#Falsch: Die positive Binärzahl 51 stellt man als 00110011 dar. Das Zweierkomplement davon ist 11001101
+~11010001
+#Falsch: Die positive Binärzahl 51 stellt man als 00110011 dar. Das Zweierkomplement davon ist 11001101
+}
 
-::-124 im Zweierkomplement als 10000100 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-124** im 8-bit Zweierkomplement dar?{
-    =10000100 
-    #Ja. Die positive Binärzahl 124 stellt man als 01111100 dar. Das Zweierkomplement davon ist 10000100
-    ~10000011 
-    #Falsch: Die positive Binärzahl 124 stellt man als 01111100 dar. Das Zweierkomplement davon ist 10000100
-    ~10000110 
-    #Falsch: Die positive Binärzahl 124 stellt man als 01111100 dar. Das Zweierkomplement davon ist 10000100
-    ~10000010 
-    #Falsch: Die positive Binärzahl 124 stellt man als 01111100 dar. Das Zweierkomplement davon ist 10000100
-    }
+::-114 im Zweierkomplement als 10001110 darstellen::
+[markdown]Wie stellt man die negative Zahl **-114** im 8-bit Zweierkomplement dar?{
+=10001110
+#Ja. Die positive Binärzahl 114 stellt man als 01110010 dar. Das Zweierkomplement davon ist 10001110
+~10001101
+#Falsch: Die positive Binärzahl 114 stellt man als 01110010 dar. Das Zweierkomplement davon ist 10001110
+~10001111
+#Falsch: Die positive Binärzahl 114 stellt man als 01110010 dar. Das Zweierkomplement davon ist 10001110
+~10001011
+#Falsch: Die positive Binärzahl 114 stellt man als 01110010 dar. Das Zweierkomplement davon ist 10001110
+}
 
-::-99 im Zweierkomplement als 10011101 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-99** im 8-bit Zweierkomplement dar?{
-    =10011101 
-    #Ja. Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
-    ~10011110 
-    #Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
-    ~10011100 
-    #Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
-    ~10011011 
-    #Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
-    }
+::-52 im Zweierkomplement als 11001100 darstellen::
+[markdown]Wie stellt man die negative Zahl **-52** im 8-bit Zweierkomplement dar?{
+=11001100
+#Ja. Die positive Binärzahl 52 stellt man als 00110100 dar. Das Zweierkomplement davon ist 11001100
+~11001101
+#Falsch: Die positive Binärzahl 52 stellt man als 00110100 dar. Das Zweierkomplement davon ist 11001100
+~11001110
+#Falsch: Die positive Binärzahl 52 stellt man als 00110100 dar. Das Zweierkomplement davon ist 11001100
+~11010000
+#Falsch: Die positive Binärzahl 52 stellt man als 00110100 dar. Das Zweierkomplement davon ist 11001100
+}
 
-::-87 im Zweierkomplement als 10101001 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-87** im 8-bit Zweierkomplement dar?{
-    =10101001 
-    #Ja. Die positive Binärzahl 87 stellt man als 01010111 dar. Das Zweierkomplement davon ist 10101001
-    ~10101000 
-    #Falsch: Die positive Binärzahl 87 stellt man als 01010111 dar. Das Zweierkomplement davon ist 10101001
-    ~10101010 
-    #Falsch: Die positive Binärzahl 87 stellt man als 01010111 dar. Das Zweierkomplement davon ist 10101001
-    ~10100111 
-    #Falsch: Die positive Binärzahl 87 stellt man als 01010111 dar. Das Zweierkomplement davon ist 10101001
-    }
+::-112 im Zweierkomplement als 10010000 darstellen::
+[markdown]Wie stellt man die negative Zahl **-112** im 8-bit Zweierkomplement dar?{
+=10010000
+#Ja. Die positive Binärzahl 112 stellt man als 01110000 dar. Das Zweierkomplement davon ist 10010000
+~10010001
+#Falsch: Die positive Binärzahl 112 stellt man als 01110000 dar. Das Zweierkomplement davon ist 10010000
+~10010010
+#Falsch: Die positive Binärzahl 112 stellt man als 01110000 dar. Das Zweierkomplement davon ist 10010000
+~10001101
+#Falsch: Die positive Binärzahl 112 stellt man als 01110000 dar. Das Zweierkomplement davon ist 10010000
+}
 
-::-12 im Zweierkomplement als 11110100 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-12** im 8-bit Zweierkomplement dar?{
-    =11110100 
-    #Ja. Die positive Binärzahl 12 stellt man als 00001100 dar. Das Zweierkomplement davon ist 11110100
-    ~11110101 
-    #Falsch: Die positive Binärzahl 12 stellt man als 00001100 dar. Das Zweierkomplement davon ist 11110100
-    ~11110110 
-    #Falsch: Die positive Binärzahl 12 stellt man als 00001100 dar. Das Zweierkomplement davon ist 11110100
-    ~11110010 
-    #Falsch: Die positive Binärzahl 12 stellt man als 00001100 dar. Das Zweierkomplement davon ist 11110100
-    }
+::-121 im Zweierkomplement als 10000111 darstellen::
+[markdown]Wie stellt man die negative Zahl **-121** im 8-bit Zweierkomplement dar?{
+=10000111
+#Ja. Die positive Binärzahl 121 stellt man als 01111001 dar. Das Zweierkomplement davon ist 10000111
+~10000110
+#Falsch: Die positive Binärzahl 121 stellt man als 01111001 dar. Das Zweierkomplement davon ist 10000111
+~10001001
+#Falsch: Die positive Binärzahl 121 stellt man als 01111001 dar. Das Zweierkomplement davon ist 10000111
+~10000101
+#Falsch: Die positive Binärzahl 121 stellt man als 01111001 dar. Das Zweierkomplement davon ist 10000111
+}
 
-::-61 im Zweierkomplement als 11000011 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-61** im 8-bit Zweierkomplement dar?{
-    =11000011 
-    #Ja. Die positive Binärzahl 61 stellt man als 00111101 dar. Das Zweierkomplement davon ist 11000011
-    ~11000100 
-    #Falsch: Die positive Binärzahl 61 stellt man als 00111101 dar. Das Zweierkomplement davon ist 11000011
-    ~11000101 
-    #Falsch: Die positive Binärzahl 61 stellt man als 00111101 dar. Das Zweierkomplement davon ist 11000011
-    ~11000001 
-    #Falsch: Die positive Binärzahl 61 stellt man als 00111101 dar. Das Zweierkomplement davon ist 11000011
-    }
+::-71 im Zweierkomplement als 10111001 darstellen::
+[markdown]Wie stellt man die negative Zahl **-71** im 8-bit Zweierkomplement dar?{
+=10111001
+#Ja. Die positive Binärzahl 71 stellt man als 01000111 dar. Das Zweierkomplement davon ist 10111001
+~10111010
+#Falsch: Die positive Binärzahl 71 stellt man als 01000111 dar. Das Zweierkomplement davon ist 10111001
+~10110111
+#Falsch: Die positive Binärzahl 71 stellt man als 01000111 dar. Das Zweierkomplement davon ist 10111001
+~10110101
+#Falsch: Die positive Binärzahl 71 stellt man als 01000111 dar. Das Zweierkomplement davon ist 10111001
+}
 
-::-53 im Zweierkomplement als 11001011 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-53** im 8-bit Zweierkomplement dar?{
-    =11001011 
-    #Ja. Die positive Binärzahl 53 stellt man als 00110101 dar. Das Zweierkomplement davon ist 11001011
-    ~11001101 
-    #Falsch: Die positive Binärzahl 53 stellt man als 00110101 dar. Das Zweierkomplement davon ist 11001011
-    ~11001000 
-    #Falsch: Die positive Binärzahl 53 stellt man als 00110101 dar. Das Zweierkomplement davon ist 11001011
-    ~11000111 
-    #Falsch: Die positive Binärzahl 53 stellt man als 00110101 dar. Das Zweierkomplement davon ist 11001011
-    }
+::-123 im Zweierkomplement als 10000101 darstellen::
+[markdown]Wie stellt man die negative Zahl **-123** im 8-bit Zweierkomplement dar?{
+=10000101
+#Ja. Die positive Binärzahl 123 stellt man als 01111011 dar. Das Zweierkomplement davon ist 10000101
+~10000110
+#Falsch: Die positive Binärzahl 123 stellt man als 01111011 dar. Das Zweierkomplement davon ist 10000101
+~10001000
+#Falsch: Die positive Binärzahl 123 stellt man als 01111011 dar. Das Zweierkomplement davon ist 10000101
+~10001001
+#Falsch: Die positive Binärzahl 123 stellt man als 01111011 dar. Das Zweierkomplement davon ist 10000101
+}
 
-::-50 im Zweierkomplement als 11001110 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-50** im 8-bit Zweierkomplement dar?{
-    =11001110 
-    #Ja. Die positive Binärzahl 50 stellt man als 00110010 dar. Das Zweierkomplement davon ist 11001110
-    ~11001101 
-    #Falsch: Die positive Binärzahl 50 stellt man als 00110010 dar. Das Zweierkomplement davon ist 11001110
-    ~11001100 
-    #Falsch: Die positive Binärzahl 50 stellt man als 00110010 dar. Das Zweierkomplement davon ist 11001110
-    ~11001011 
-    #Falsch: Die positive Binärzahl 50 stellt man als 00110010 dar. Das Zweierkomplement davon ist 11001110
-    }
-
-::-33 im Zweierkomplement als 11011111 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-33** im 8-bit Zweierkomplement dar?{
-    =11011111 
-    #Ja. Die positive Binärzahl 33 stellt man als 00100001 dar. Das Zweierkomplement davon ist 11011111
-    ~11011101 
-    #Falsch: Die positive Binärzahl 33 stellt man als 00100001 dar. Das Zweierkomplement davon ist 11011111
-    ~11100101 
-    #Falsch: Die positive Binärzahl 33 stellt man als 00100001 dar. Das Zweierkomplement davon ist 11011111
-    ~11011001 
-    #Falsch: Die positive Binärzahl 33 stellt man als 00100001 dar. Das Zweierkomplement davon ist 11011111
-    }
-
-::-55 im Zweierkomplement als 11001001 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-55** im 8-bit Zweierkomplement dar?{
-    =11001001 
-    #Ja. Die positive Binärzahl 55 stellt man als 00110111 dar. Das Zweierkomplement davon ist 11001001
-    ~11001010 
-    #Falsch: Die positive Binärzahl 55 stellt man als 00110111 dar. Das Zweierkomplement davon ist 11001001
-    ~11001000 
-    #Falsch: Die positive Binärzahl 55 stellt man als 00110111 dar. Das Zweierkomplement davon ist 11001001
-    ~11001100 
-    #Falsch: Die positive Binärzahl 55 stellt man als 00110111 dar. Das Zweierkomplement davon ist 11001001
-    }
+::-103 im Zweierkomplement als 10011001 darstellen::
+[markdown]Wie stellt man die negative Zahl **-103** im 8-bit Zweierkomplement dar?{
+=10011001
+#Ja. Die positive Binärzahl 103 stellt man als 01100111 dar. Das Zweierkomplement davon ist 10011001
+~10011010
+#Falsch: Die positive Binärzahl 103 stellt man als 01100111 dar. Das Zweierkomplement davon ist 10011001
+~10011000
+#Falsch: Die positive Binärzahl 103 stellt man als 01100111 dar. Das Zweierkomplement davon ist 10011001
+~10010111
+#Falsch: Die positive Binärzahl 103 stellt man als 01100111 dar. Das Zweierkomplement davon ist 10011001
+}
 
 ::-34 im Zweierkomplement als 11011110 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-34** im 8-bit Zweierkomplement dar?{
-    =11011110 
-    #Ja. Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
-    ~11011101 
-    #Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
-    ~11100001 
-    #Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
-    ~11100011 
-    #Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
-    }
+[markdown]Wie stellt man die negative Zahl **-34** im 8-bit Zweierkomplement dar?{
+=11011110
+#Ja. Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
+~11100000
+#Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
+~11100001
+#Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
+~11100011
+#Falsch: Die positive Binärzahl 34 stellt man als 00100010 dar. Das Zweierkomplement davon ist 11011110
+}
 
-::-40 im Zweierkomplement als 11011000 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-40** im 8-bit Zweierkomplement dar?{
-    =11011000 
-    #Ja. Die positive Binärzahl 40 stellt man als 00101000 dar. Das Zweierkomplement davon ist 11011000
-    ~11011001 
-    #Falsch: Die positive Binärzahl 40 stellt man als 00101000 dar. Das Zweierkomplement davon ist 11011000
-    ~11011011 
-    #Falsch: Die positive Binärzahl 40 stellt man als 00101000 dar. Das Zweierkomplement davon ist 11011000
-    ~11010100 
-    #Falsch: Die positive Binärzahl 40 stellt man als 00101000 dar. Das Zweierkomplement davon ist 11011000
-    }
+::-72 im Zweierkomplement als 10111000 darstellen::
+[markdown]Wie stellt man die negative Zahl **-72** im 8-bit Zweierkomplement dar?{
+=10111000
+#Ja. Die positive Binärzahl 72 stellt man als 01001000 dar. Das Zweierkomplement davon ist 10111000
+~10111001
+#Falsch: Die positive Binärzahl 72 stellt man als 01001000 dar. Das Zweierkomplement davon ist 10111000
+~10110111
+#Falsch: Die positive Binärzahl 72 stellt man als 01001000 dar. Das Zweierkomplement davon ist 10111000
+~10110101
+#Falsch: Die positive Binärzahl 72 stellt man als 01001000 dar. Das Zweierkomplement davon ist 10111000
+}
 
-::-18 im Zweierkomplement als 11101110 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-18** im 8-bit Zweierkomplement dar?{
-    =11101110 
-    #Ja. Die positive Binärzahl 18 stellt man als 00010010 dar. Das Zweierkomplement davon ist 11101110
-    ~11101101 
-    #Falsch: Die positive Binärzahl 18 stellt man als 00010010 dar. Das Zweierkomplement davon ist 11101110
-    ~11110000 
-    #Falsch: Die positive Binärzahl 18 stellt man als 00010010 dar. Das Zweierkomplement davon ist 11101110
-    ~11101011 
-    #Falsch: Die positive Binärzahl 18 stellt man als 00010010 dar. Das Zweierkomplement davon ist 11101110
-    }
+::-64 im Zweierkomplement als 11000000 darstellen::
+[markdown]Wie stellt man die negative Zahl **-64** im 8-bit Zweierkomplement dar?{
+=11000000
+#Ja. Die positive Binärzahl 64 stellt man als 01000000 dar. Das Zweierkomplement davon ist 11000000
+~11000001
+#Falsch: Die positive Binärzahl 64 stellt man als 01000000 dar. Das Zweierkomplement davon ist 11000000
+~10111110
+#Falsch: Die positive Binärzahl 64 stellt man als 01000000 dar. Das Zweierkomplement davon ist 11000000
+~10111101
+#Falsch: Die positive Binärzahl 64 stellt man als 01000000 dar. Das Zweierkomplement davon ist 11000000
+}
 
-::-118 im Zweierkomplement als 10001010 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-118** im 8-bit Zweierkomplement dar?{
-    =10001010 
-    #Ja. Die positive Binärzahl 118 stellt man als 01110110 dar. Das Zweierkomplement davon ist 10001010
-    ~10001001 
-    #Falsch: Die positive Binärzahl 118 stellt man als 01110110 dar. Das Zweierkomplement davon ist 10001010
-    ~10001000 
-    #Falsch: Die positive Binärzahl 118 stellt man als 01110110 dar. Das Zweierkomplement davon ist 10001010
-    ~10000111 
-    #Falsch: Die positive Binärzahl 118 stellt man als 01110110 dar. Das Zweierkomplement davon ist 10001010
-    }
+::-23 im Zweierkomplement als 11101001 darstellen::
+[markdown]Wie stellt man die negative Zahl **-23** im 8-bit Zweierkomplement dar?{
+=11101001
+#Ja. Die positive Binärzahl 23 stellt man als 00010111 dar. Das Zweierkomplement davon ist 11101001
+~11101010
+#Falsch: Die positive Binärzahl 23 stellt man als 00010111 dar. Das Zweierkomplement davon ist 11101001
+~11100110
+#Falsch: Die positive Binärzahl 23 stellt man als 00010111 dar. Das Zweierkomplement davon ist 11101001
+~11100101
+#Falsch: Die positive Binärzahl 23 stellt man als 00010111 dar. Das Zweierkomplement davon ist 11101001
+}
 
-::-35 im Zweierkomplement als 11011101 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-35** im 8-bit Zweierkomplement dar?{
-    =11011101 
-    #Ja. Die positive Binärzahl 35 stellt man als 00100011 dar. Das Zweierkomplement davon ist 11011101
-    ~11011110 
-    #Falsch: Die positive Binärzahl 35 stellt man als 00100011 dar. Das Zweierkomplement davon ist 11011101
-    ~11011011 
-    #Falsch: Die positive Binärzahl 35 stellt man als 00100011 dar. Das Zweierkomplement davon ist 11011101
-    ~11011010 
-    #Falsch: Die positive Binärzahl 35 stellt man als 00100011 dar. Das Zweierkomplement davon ist 11011101
-    }
+::-32 im Zweierkomplement als 11100000 darstellen::
+[markdown]Wie stellt man die negative Zahl **-32** im 8-bit Zweierkomplement dar?{
+=11100000
+#Ja. Die positive Binärzahl 32 stellt man als 00100000 dar. Das Zweierkomplement davon ist 11100000
+~11011111
+#Falsch: Die positive Binärzahl 32 stellt man als 00100000 dar. Das Zweierkomplement davon ist 11100000
+~11100010
+#Falsch: Die positive Binärzahl 32 stellt man als 00100000 dar. Das Zweierkomplement davon ist 11100000
+~11011101
+#Falsch: Die positive Binärzahl 32 stellt man als 00100000 dar. Das Zweierkomplement davon ist 11100000
+}
 
-::-74 im Zweierkomplement als 10110110 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-74** im 8-bit Zweierkomplement dar?{
-    =10110110 
-    #Ja. Die positive Binärzahl 74 stellt man als 01001010 dar. Das Zweierkomplement davon ist 10110110
-    ~10110111 
-    #Falsch: Die positive Binärzahl 74 stellt man als 01001010 dar. Das Zweierkomplement davon ist 10110110
-    ~10110101 
-    #Falsch: Die positive Binärzahl 74 stellt man als 01001010 dar. Das Zweierkomplement davon ist 10110110
-    ~10110100 
-    #Falsch: Die positive Binärzahl 74 stellt man als 01001010 dar. Das Zweierkomplement davon ist 10110110
-    }
+::-45 im Zweierkomplement als 11010011 darstellen::
+[markdown]Wie stellt man die negative Zahl **-45** im 8-bit Zweierkomplement dar?{
+=11010011
+#Ja. Die positive Binärzahl 45 stellt man als 00101101 dar. Das Zweierkomplement davon ist 11010011
+~11010101
+#Falsch: Die positive Binärzahl 45 stellt man als 00101101 dar. Das Zweierkomplement davon ist 11010011
+~11010110
+#Falsch: Die positive Binärzahl 45 stellt man als 00101101 dar. Das Zweierkomplement davon ist 11010011
+~11010000
+#Falsch: Die positive Binärzahl 45 stellt man als 00101101 dar. Das Zweierkomplement davon ist 11010011
+}
 
-::-120 im Zweierkomplement als 10001000 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-120** im 8-bit Zweierkomplement dar?{
-    =10001000 
-    #Ja. Die positive Binärzahl 120 stellt man als 01111000 dar. Das Zweierkomplement davon ist 10001000
-    ~10001001 
-    #Falsch: Die positive Binärzahl 120 stellt man als 01111000 dar. Das Zweierkomplement davon ist 10001000
-    ~10000110 
-    #Falsch: Die positive Binärzahl 120 stellt man als 01111000 dar. Das Zweierkomplement davon ist 10001000
-    ~10001011 
-    #Falsch: Die positive Binärzahl 120 stellt man als 01111000 dar. Das Zweierkomplement davon ist 10001000
-    }
+::-39 im Zweierkomplement als 11011001 darstellen::
+[markdown]Wie stellt man die negative Zahl **-39** im 8-bit Zweierkomplement dar?{
+=11011001
+#Ja. Die positive Binärzahl 39 stellt man als 00100111 dar. Das Zweierkomplement davon ist 11011001
+~11011010
+#Falsch: Die positive Binärzahl 39 stellt man als 00100111 dar. Das Zweierkomplement davon ist 11011001
+~11011000
+#Falsch: Die positive Binärzahl 39 stellt man als 00100111 dar. Das Zweierkomplement davon ist 11011001
+~11011011
+#Falsch: Die positive Binärzahl 39 stellt man als 00100111 dar. Das Zweierkomplement davon ist 11011001
+}
 
-::-60 im Zweierkomplement als 11000100 darstellen::
-    [markdown]Wie stellt man die negative Zahl **-60** im 8-bit Zweierkomplement dar?{
-    =11000100 
-    #Ja. Die positive Binärzahl 60 stellt man als 00111100 dar. Das Zweierkomplement davon ist 11000100
-    ~11000111 
-    #Falsch: Die positive Binärzahl 60 stellt man als 00111100 dar. Das Zweierkomplement davon ist 11000100
-    ~11000000 
-    #Falsch: Die positive Binärzahl 60 stellt man als 00111100 dar. Das Zweierkomplement davon ist 11000100
-    ~11001001 
-    #Falsch: Die positive Binärzahl 60 stellt man als 00111100 dar. Das Zweierkomplement davon ist 11000100
-    }
+::-101 im Zweierkomplement als 10011011 darstellen::
+[markdown]Wie stellt man die negative Zahl **-101** im 8-bit Zweierkomplement dar?{
+=10011011
+#Ja. Die positive Binärzahl 101 stellt man als 01100101 dar. Das Zweierkomplement davon ist 10011011
+~10011100
+#Falsch: Die positive Binärzahl 101 stellt man als 01100101 dar. Das Zweierkomplement davon ist 10011011
+~10011110
+#Falsch: Die positive Binärzahl 101 stellt man als 01100101 dar. Das Zweierkomplement davon ist 10011011
+~10100000
+#Falsch: Die positive Binärzahl 101 stellt man als 01100101 dar. Das Zweierkomplement davon ist 10011011
+}
 
+::-91 im Zweierkomplement als 10100101 darstellen::
+[markdown]Wie stellt man die negative Zahl **-91** im 8-bit Zweierkomplement dar?{
+=10100101
+#Ja. Die positive Binärzahl 91 stellt man als 01011011 dar. Das Zweierkomplement davon ist 10100101
+~10100100
+#Falsch: Die positive Binärzahl 91 stellt man als 01011011 dar. Das Zweierkomplement davon ist 10100101
+~10100111
+#Falsch: Die positive Binärzahl 91 stellt man als 01011011 dar. Das Zweierkomplement davon ist 10100101
+~10100011
+#Falsch: Die positive Binärzahl 91 stellt man als 01011011 dar. Das Zweierkomplement davon ist 10100101
+}
+
+::-99 im Zweierkomplement als 10011101 darstellen::
+[markdown]Wie stellt man die negative Zahl **-99** im 8-bit Zweierkomplement dar?{
+=10011101
+#Ja. Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
+~10011100
+#Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
+~10011111
+#Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
+~10100000
+#Falsch: Die positive Binärzahl 99 stellt man als 01100011 dar. Das Zweierkomplement davon ist 10011101
+}
