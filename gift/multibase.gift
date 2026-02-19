@@ -1,390 +1,520 @@
-::14 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 14 dezimal (Basis 10) entspricht der Zahl...
+::16 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 16 dezimal (Basis 10) entspricht der Zahl...
     {
-    =E hexadezimal (Basis 16)
-    #Richtig! Denn E·16^0 \= 14
-    ~11 hexadezimal (Basis 16) 
-    #Falsch, denn 16^0 + 16^1 \= 17
-    ~14 oktal (Basis 8) 
-    #Falsch, denn 4·8^0 + 8^1 \= 12
-    ~F hexadezimal (Basis 16) 
-    #Falsch, denn F·16^0 \= 15
+    =10000 binär (Basis 2)
+    #Richtig! Denn $$2^4 \= 16$$
+    ~23 oktal (Basis 8) 
+    #Falsch, denn 3·8^0 + 2·8^1 \= 19
+    ~32 mit Basis 4 
+    #Falsch, denn 2·4^0 + 3·4^1 \= 14
+    ~210 mit Basis 3 
+    #Falsch, denn 3^1 + 2·3^2 \= 21
     }
 
-::101010 binär (Basis 2) umwandeln::
-    [html]Die Zahl 101010 binär (Basis 2) entspricht der Zahl...
+::110100 binär (Basis 2) umwandeln::
+    [html]Die Zahl 110100 binär (Basis 2) entspricht der Zahl...
     {
-    =42 dezimal (Basis 10)
-    #Richtig! Denn 2^1 + 2^3 + 2^5\= 42 und <br>2·10^0 + 4·10^1 \= 42
-    ~51 mit Basis 7 
-    #Falsch, denn 2^1 + 2^3 + 2^5\= 42 und <br>7^0 + 5·7^1 \= 36
-    ~2E hexadezimal (Basis 16) 
-    #Falsch, denn 2^1 + 2^3 + 2^5\= 42 und <br>E·16^0 + 2·16^1 \= 46
-    ~51 oktal (Basis 8) 
-    #Falsch, denn 2^1 + 2^3 + 2^5\= 42 und <br>8^0 + 5·8^1 \= 41
+    =52 dezimal (Basis 10)
+    #Richtig! Denn 2^2 + 2^4 + 2^5\= 52 und <br>$$2·10^0 + 5·10^1 \= 52$$
+    ~55 dezimal (Basis 10) 
+    #Falsch, denn 2^2 + 2^4 + 2^5\= 52 und <br>5·10^0 + 5·10^1 \= 55
+    ~73 oktal (Basis 8) 
+    #Falsch, denn 2^2 + 2^4 + 2^5\= 52 und <br>3·8^0 + 7·8^1 \= 59
+    ~63 oktal (Basis 8) 
+    #Falsch, denn 2^2 + 2^4 + 2^5\= 52 und <br>3·8^0 + 6·8^1 \= 51
     }
 
-::10 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 10 dezimal (Basis 10) entspricht der Zahl...
+::56 oktal (Basis 8) umwandeln::
+    [html]Die Zahl 56 oktal (Basis 8) entspricht der Zahl...
     {
-    =A hexadezimal (Basis 16)
-    #Richtig! Denn A·16^0 \= 10
-    ~13 mit Basis 9 
-    #Falsch, denn 3·9^0 + 9^1 \= 12
-    ~1001 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^3 \= 9
-    ~17 oktal (Basis 8) 
-    #Falsch, denn 7·8^0 + 8^1 \= 15
-    }
-
-::30 oktal (Basis 8) umwandeln::
-    [html]Die Zahl 30 oktal (Basis 8) entspricht der Zahl...
-    {
-    =18 hexadezimal (Basis 16)
-    #Richtig! Denn 3·8^1\= 24 und <br>8·16^0 + 16^1 \= 24
-    ~10110 binär (Basis 2) 
-    #Falsch, denn 3·8^1\= 24 und <br>2^1 + 2^2 + 2^4 \= 22
-    ~1010 mit Basis 3 
-    #Falsch, denn 3·8^1\= 24 und <br>3^1 + 3^3 \= 30
-    ~23 dezimal (Basis 10) 
-    #Falsch, denn 3·8^1\= 24 und <br>3·10^0 + 2·10^1 \= 23
+    =46 dezimal (Basis 10)
+    #Richtig! Denn 6·8^0 + 5·8^1\= 46 und <br>$$6·10^0 + 4·10^1 \= 46$$
+    ~41 dezimal (Basis 10) 
+    #Falsch, denn 6·8^0 + 5·8^1\= 46 und <br>10^0 + 4·10^1 \= 41
+    ~31 hexadezimal (Basis 16) 
+    #Falsch, denn 6·8^0 + 5·8^1\= 46 und <br>16^0 + 3·16^1 \= 49
+    ~313 mit Basis 4 
+    #Falsch, denn 6·8^0 + 5·8^1\= 46 und <br>3·4^0 + 4^1 + 3·4^2 \= 55
     }
 
 ::32 dezimal (Basis 10) umwandeln::
     [html]Die Zahl 32 dezimal (Basis 10) entspricht der Zahl...
     {
-    =1012 mit Basis 3
-    #Richtig! Denn 2·3^0 + 3^1 + 3^3 \= 32
-    ~1C hexadezimal (Basis 16) 
-    #Falsch, denn C·16^0 + 16^1 \= 28
-    ~50 mit Basis 7 
-    #Falsch, denn 5·7^1 \= 35
+    =112 mit Basis 5
+    #Richtig! Denn $$2·5^0 + 5^1 + 5^2 \= 32$$
+    ~36 oktal (Basis 8) 
+    #Falsch, denn 6·8^0 + 3·8^1 \= 30
+    ~43 oktal (Basis 8) 
+    #Falsch, denn 3·8^0 + 4·8^1 \= 35
+    ~44 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 4·8^1 \= 36
+    }
+
+::27 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 27 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =36 mit Basis 7
+    #Richtig! Denn $$6·7^0 + 3·7^1 \= 27$$
+    ~36 oktal (Basis 8) 
+    #Falsch, denn 6·8^0 + 3·8^1 \= 30
+    ~19 hexadezimal (Basis 16) 
+    #Falsch, denn 9·16^0 + 16^1 \= 25
     ~41 oktal (Basis 8) 
     #Falsch, denn 8^0 + 4·8^1 \= 33
     }
 
-::23 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 23 dezimal (Basis 10) entspricht der Zahl...
+::23 oktal (Basis 8) umwandeln::
+    [html]Die Zahl 23 oktal (Basis 8) entspricht der Zahl...
     {
-    =27 oktal (Basis 8)
-    #Richtig! Denn 7·8^0 + 2·8^1 \= 23
-    ~18 hexadezimal (Basis 16) 
-    #Falsch, denn 8·16^0 + 16^1 \= 24
-    ~25 oktal (Basis 8) 
-    #Falsch, denn 5·8^0 + 2·8^1 \= 21
-    ~11011 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^1 + 2^3 + 2^4 \= 27
+    =10011 binär (Basis 2)
+    #Richtig! Denn 3·8^0 + 2·8^1\= 19 und <br>$$2^0 + 2^1 + 2^4 \= 19$$
+    ~F hexadezimal (Basis 16) 
+    #Falsch, denn 3·8^0 + 2·8^1\= 19 und <br>F·16^0 \= 15
+    ~18 dezimal (Basis 10) 
+    #Falsch, denn 3·8^0 + 2·8^1\= 19 und <br>8·10^0 + 10^1 \= 18
+    ~31 mit Basis 5 
+    #Falsch, denn 3·8^0 + 2·8^1\= 19 und <br>5^0 + 3·5^1 \= 16
     }
 
-::70 oktal (Basis 8) umwandeln::
-    [html]Die Zahl 70 oktal (Basis 8) entspricht der Zahl...
+::38 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 38 dezimal (Basis 10) entspricht der Zahl...
     {
-    =38 hexadezimal (Basis 16)
-    #Richtig! Denn 7·8^1\= 56 und <br>8·16^0 + 3·16^1 \= 56
-    ~37 hexadezimal (Basis 16) 
-    #Falsch, denn 7·8^1\= 56 und <br>7·16^0 + 3·16^1 \= 55
-    ~36 hexadezimal (Basis 16) 
-    #Falsch, denn 7·8^1\= 56 und <br>6·16^0 + 3·16^1 \= 54
-    ~53 dezimal (Basis 10) 
-    #Falsch, denn 7·8^1\= 56 und <br>3·10^0 + 5·10^1 \= 53
+    =26 hexadezimal (Basis 16)
+    #Richtig! Denn $$6·16^0 + 2·16^1 \= 38$$
+    ~220 mit Basis 4 
+    #Falsch, denn 2·4^1 + 2·4^2 \= 40
+    ~101010 binär (Basis 2) 
+    #Falsch, denn 2^1 + 2^3 + 2^5 \= 42
+    ~44 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 4·8^1 \= 36
     }
 
-::11111 binär (Basis 2) umwandeln::
-    [html]Die Zahl 11111 binär (Basis 2) entspricht der Zahl...
+::14 oktal (Basis 8) umwandeln::
+    [html]Die Zahl 14 oktal (Basis 8) entspricht der Zahl...
     {
-    =1F hexadezimal (Basis 16)
-    #Richtig! Denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4\= 31 und <br>F·16^0 + 16^1 \= 31
-    ~35 oktal (Basis 8) 
-    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4\= 31 und <br>5·8^0 + 3·8^1 \= 29
+    =C hexadezimal (Basis 16)
+    #Richtig! Denn 4·8^0 + 8^1\= 12 und <br>$$C·16^0 \= 12$$
+    ~14 dezimal (Basis 10) 
+    #Falsch, denn 4·8^0 + 8^1\= 12 und <br>4·10^0 + 10^1 \= 14
+    ~F hexadezimal (Basis 16) 
+    #Falsch, denn 4·8^0 + 8^1\= 12 und <br>F·16^0 \= 15
+    ~10 hexadezimal (Basis 16) 
+    #Falsch, denn 4·8^0 + 8^1\= 12 und <br>16^1 \= 16
+    }
+
+::101111 binär (Basis 2) umwandeln::
+    [html]Die Zahl 101111 binär (Basis 2) entspricht der Zahl...
+    {
+    =1202 mit Basis 3
+    #Richtig! Denn 2^0 + 2^1 + 2^2 + 2^3 + 2^5\= 47 und <br>$$2·3^0 + 2·3^2 + 3^3 \= 47$$
+    ~302 mit Basis 4 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^5\= 47 und <br>2·4^0 + 3·4^2 \= 50
+    ~66 oktal (Basis 8) 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^5\= 47 und <br>6·8^0 + 6·8^1 \= 54
+    ~49 dezimal (Basis 10) 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^5\= 47 und <br>9·10^0 + 4·10^1 \= 49
+    }
+
+::29 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 29 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =1D hexadezimal (Basis 16)
+    #Richtig! Denn $$D·16^0 + 16^1 \= 29$$
+    ~26 oktal (Basis 8) 
+    #Falsch, denn 6·8^0 + 2·8^1 \= 22
+    ~34 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 3·8^1 \= 28
+    ~42 oktal (Basis 8) 
+    #Falsch, denn 2·8^0 + 4·8^1 \= 34
+    }
+
+::34 oktal (Basis 8) umwandeln::
+    [html]Die Zahl 34 oktal (Basis 8) entspricht der Zahl...
+    {
+    =28 dezimal (Basis 10)
+    #Richtig! Denn 4·8^0 + 3·8^1\= 28 und <br>$$8·10^0 + 2·10^1 \= 28$$
+    ~21 dezimal (Basis 10) 
+    #Falsch, denn 4·8^0 + 3·8^1\= 28 und <br>10^0 + 2·10^1 \= 21
+    ~19 hexadezimal (Basis 16) 
+    #Falsch, denn 4·8^0 + 3·8^1\= 28 und <br>9·16^0 + 16^1 \= 25
+    ~100011 binär (Basis 2) 
+    #Falsch, denn 4·8^0 + 3·8^1\= 28 und <br>2^0 + 2^1 + 2^5 \= 35
+    }
+
+::101000 binär (Basis 2) umwandeln::
+    [html]Die Zahl 101000 binär (Basis 2) entspricht der Zahl...
+    {
+    =40 dezimal (Basis 10)
+    #Richtig! Denn 2^3 + 2^5\= 40 und <br>$$4·10^1 \= 40$$
+    ~302 mit Basis 4 
+    #Falsch, denn 2^3 + 2^5\= 40 und <br>2·4^0 + 3·4^2 \= 50
+    ~123 mit Basis 5 
+    #Falsch, denn 2^3 + 2^5\= 40 und <br>3·5^0 + 2·5^1 + 5^2 \= 38
+    ~45 dezimal (Basis 10) 
+    #Falsch, denn 2^3 + 2^5\= 40 und <br>5·10^0 + 4·10^1 \= 45
+    }
+
+::33 hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl 33 hexadezimal (Basis 16) entspricht der Zahl...
+    {
+    =63 oktal (Basis 8)
+    #Richtig! Denn 3·16^0 + 3·16^1\= 51 und <br>$$3·8^0 + 6·8^1 \= 51$$
+    ~110100 binär (Basis 2) 
+    #Falsch, denn 3·16^0 + 3·16^1\= 51 und <br>2^2 + 2^4 + 2^5 \= 52
+    ~111011 binär (Basis 2) 
+    #Falsch, denn 3·16^0 + 3·16^1\= 51 und <br>2^0 + 2^1 + 2^3 + 2^4 + 2^5 \= 59
+    ~57 dezimal (Basis 10) 
+    #Falsch, denn 3·16^0 + 3·16^1\= 51 und <br>7·10^0 + 5·10^1 \= 57
+    }
+
+::45 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 45 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =55 oktal (Basis 8)
+    #Richtig! Denn $$5·8^0 + 5·8^1 \= 45$$
+    ~2C hexadezimal (Basis 16) 
+    #Falsch, denn C·16^0 + 2·16^1 \= 44
+    ~53 oktal (Basis 8) 
+    #Falsch, denn 3·8^0 + 5·8^1 \= 43
+    ~1110 mit Basis 3 
+    #Falsch, denn 3^1 + 3^2 + 3^3 \= 39
+    }
+
+::100101 binär (Basis 2) umwandeln::
+    [html]Die Zahl 100101 binär (Basis 2) entspricht der Zahl...
+    {
+    =1101 mit Basis 3
+    #Richtig! Denn 2^0 + 2^2 + 2^5\= 37 und <br>$$3^0 + 3^2 + 3^3 \= 37$$
     ~121 mit Basis 5 
-    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4\= 31 und <br>5^0 + 2·5^1 + 5^2 \= 36
-    ~32 dezimal (Basis 10) 
-    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 + 2^4\= 31 und <br>2·10^0 + 3·10^1 \= 32
-    }
-
-::41 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 41 dezimal (Basis 10) entspricht der Zahl...
-    {
-    =51 oktal (Basis 8)
-    #Richtig! Denn 8^0 + 5·8^1 \= 41
-    ~50 mit Basis 7 
-    #Falsch, denn 5·7^1 \= 35
-    ~41 oktal (Basis 8) 
-    #Falsch, denn 8^0 + 4·8^1 \= 33
-    ~110011 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^1 + 2^4 + 2^5 \= 51
+    #Falsch, denn 2^0 + 2^2 + 2^5\= 37 und <br>5^0 + 2·5^1 + 5^2 \= 36
+    ~132 mit Basis 5 
+    #Falsch, denn 2^0 + 2^2 + 2^5\= 37 und <br>2·5^0 + 3·5^1 + 5^2 \= 42
+    ~51 mit Basis 6 
+    #Falsch, denn 2^0 + 2^2 + 2^5\= 37 und <br>6^0 + 5·6^1 \= 31
     }
 
 ::24 hexadezimal (Basis 16) umwandeln::
     [html]Die Zahl 24 hexadezimal (Basis 16) entspricht der Zahl...
     {
     =100100 binär (Basis 2)
-    #Richtig! Denn 4·16^0 + 2·16^1\= 36 und <br>2^2 + 2^5 \= 36
-    ~11111 binär (Basis 2) 
-    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>2^0 + 2^1 + 2^2 + 2^3 + 2^4 \= 31
-    ~35 oktal (Basis 8) 
-    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>5·8^0 + 3·8^1 \= 29
-    ~42 oktal (Basis 8) 
-    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>2·8^0 + 4·8^1 \= 34
+    #Richtig! Denn 4·16^0 + 2·16^1\= 36 und <br>$$2^2 + 2^5 \= 36$$
+    ~37 dezimal (Basis 10) 
+    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>7·10^0 + 3·10^1 \= 37
+    ~100011 binär (Basis 2) 
+    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>2^0 + 2^1 + 2^5 \= 35
+    ~61 mit Basis 7 
+    #Falsch, denn 4·16^0 + 2·16^1\= 36 und <br>7^0 + 6·7^1 \= 43
+    }
+
+::21 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 21 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =25 oktal (Basis 8)
+    #Richtig! Denn $$5·8^0 + 2·8^1 \= 21$$
+    ~12 hexadezimal (Basis 16) 
+    #Falsch, denn 2·16^0 + 16^1 \= 18
+    ~1C hexadezimal (Basis 16) 
+    #Falsch, denn C·16^0 + 16^1 \= 28
+    ~17 hexadezimal (Basis 16) 
+    #Falsch, denn 7·16^0 + 16^1 \= 23
+    }
+
+::F hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl F hexadezimal (Basis 16) entspricht der Zahl...
+    {
+    =17 oktal (Basis 8)
+    #Richtig! Denn F·16^0\= 15 und <br>$$7·8^0 + 8^1 \= 15$$
+    ~10001 binär (Basis 2) 
+    #Falsch, denn F·16^0\= 15 und <br>2^0 + 2^4 \= 17
+    ~20 dezimal (Basis 10) 
+    #Falsch, denn F·16^0\= 15 und <br>2·10^1 \= 20
+    ~23 oktal (Basis 8) 
+    #Falsch, denn F·16^0\= 15 und <br>3·8^0 + 2·8^1 \= 19
+    }
+
+::14 hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl 14 hexadezimal (Basis 16) entspricht der Zahl...
+    {
+    =24 oktal (Basis 8)
+    #Richtig! Denn 4·16^0 + 16^1\= 20 und <br>$$4·8^0 + 2·8^1 \= 20$$
+    ~35 mit Basis 7 
+    #Falsch, denn 4·16^0 + 16^1\= 20 und <br>5·7^0 + 3·7^1 \= 26
+    ~121 mit Basis 4 
+    #Falsch, denn 4·16^0 + 16^1\= 20 und <br>4^0 + 2·4^1 + 4^2 \= 25
+    ~1110 binär (Basis 2) 
+    #Falsch, denn 4·16^0 + 16^1\= 20 und <br>2^1 + 2^2 + 2^3 \= 14
     }
 
 ::43 dezimal (Basis 10) umwandeln::
     [html]Die Zahl 43 dezimal (Basis 10) entspricht der Zahl...
     {
-    =2B hexadezimal (Basis 16)
-    #Richtig! Denn B·16^0 + 2·16^1 \= 43
-    ~25 hexadezimal (Basis 16) 
-    #Falsch, denn 5·16^0 + 2·16^1 \= 37
-    ~51 oktal (Basis 8) 
-    #Falsch, denn 8^0 + 5·8^1 \= 41
-    ~2C hexadezimal (Basis 16) 
-    #Falsch, denn C·16^0 + 2·16^1 \= 44
+    =53 oktal (Basis 8)
+    #Richtig! Denn $$3·8^0 + 5·8^1 \= 43$$
+    ~45 oktal (Basis 8) 
+    #Falsch, denn 5·8^0 + 4·8^1 \= 37
+    ~63 oktal (Basis 8) 
+    #Falsch, denn 3·8^0 + 6·8^1 \= 51
+    ~61 oktal (Basis 8) 
+    #Falsch, denn 8^0 + 6·8^1 \= 49
     }
 
-::10 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 10 hexadezimal (Basis 16) entspricht der Zahl...
+::11110 binär (Basis 2) umwandeln::
+    [html]Die Zahl 11110 binär (Basis 2) entspricht der Zahl...
     {
-    =20 oktal (Basis 8)
-    #Richtig! Denn 16^1\= 16 und <br>2·8^1 \= 16
-    ~32 oktal (Basis 8) 
-    #Falsch, denn 16^1\= 16 und <br>2·8^0 + 3·8^1 \= 26
-    ~113 mit Basis 4 
-    #Falsch, denn 16^1\= 16 und <br>3·4^0 + 4^1 + 4^2 \= 23
-    ~10001 binär (Basis 2) 
-    #Falsch, denn 16^1\= 16 und <br>2^0 + 2^4 \= 17
+    =1E hexadezimal (Basis 16)
+    #Richtig! Denn 2^1 + 2^2 + 2^3 + 2^4\= 30 und <br>$$E·16^0 + 16^1 \= 30$$
+    ~1F hexadezimal (Basis 16) 
+    #Falsch, denn 2^1 + 2^2 + 2^3 + 2^4\= 30 und <br>F·16^0 + 16^1 \= 31
+    ~37 dezimal (Basis 10) 
+    #Falsch, denn 2^1 + 2^2 + 2^3 + 2^4\= 30 und <br>7·10^0 + 3·10^1 \= 37
+    ~28 dezimal (Basis 10) 
+    #Falsch, denn 2^1 + 2^2 + 2^3 + 2^4\= 30 und <br>8·10^0 + 2·10^1 \= 28
     }
 
-::45 oktal (Basis 8) umwandeln::
-    [html]Die Zahl 45 oktal (Basis 8) entspricht der Zahl...
+::3D hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl 3D hexadezimal (Basis 16) entspricht der Zahl...
     {
-    =37 dezimal (Basis 10)
-    #Richtig! Denn 5·8^0 + 4·8^1\= 37 und <br>7·10^0 + 3·10^1 \= 37
-    ~101000 binär (Basis 2) 
-    #Falsch, denn 5·8^0 + 4·8^1\= 37 und <br>2^3 + 2^5 \= 40
-    ~22 hexadezimal (Basis 16) 
-    #Falsch, denn 5·8^0 + 4·8^1\= 37 und <br>2·16^0 + 2·16^1 \= 34
-    ~100001 binär (Basis 2) 
-    #Falsch, denn 5·8^0 + 4·8^1\= 37 und <br>2^0 + 2^5 \= 33
+    =75 oktal (Basis 8)
+    #Richtig! Denn D·16^0 + 3·16^1\= 61 und <br>$$5·8^0 + 7·8^1 \= 61$$
+    ~76 oktal (Basis 8) 
+    #Falsch, denn D·16^0 + 3·16^1\= 61 und <br>6·8^0 + 7·8^1 \= 62
+    ~120 mit Basis 7 
+    #Falsch, denn D·16^0 + 3·16^1\= 61 und <br>2·7^1 + 7^2 \= 63
+    ~133 mit Basis 6 
+    #Falsch, denn D·16^0 + 3·16^1\= 61 und <br>3·6^0 + 3·6^1 + 6^2 \= 57
+    }
+
+::11 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 11 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =23 mit Basis 4
+    #Richtig! Denn $$3·4^0 + 2·4^1 \= 11$$
+    ~14 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 8^1 \= 12
+    ~24 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 2·8^1 \= 20
+    ~14 mit Basis 6 
+    #Falsch, denn 4·6^0 + 6^1 \= 10
+    }
+
+::25 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 25 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =11001 binär (Basis 2)
+    #Richtig! Denn $$2^0 + 2^3 + 2^4 \= 25$$
+    ~40 mit Basis 6 
+    #Falsch, denn 4·6^1 \= 24
+    ~33 oktal (Basis 8) 
+    #Falsch, denn 3·8^0 + 3·8^1 \= 27
+    ~24 oktal (Basis 8) 
+    #Falsch, denn 4·8^0 + 2·8^1 \= 20
+    }
+
+::50 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 50 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =110010 binär (Basis 2)
+    #Richtig! Denn $$2^1 + 2^4 + 2^5 \= 50$$
+    ~65 oktal (Basis 8) 
+    #Falsch, denn 5·8^0 + 6·8^1 \= 53
+    ~39 hexadezimal (Basis 16) 
+    #Falsch, denn 9·16^0 + 3·16^1 \= 57
+    ~36 hexadezimal (Basis 16) 
+    #Falsch, denn 6·16^0 + 3·16^1 \= 54
+    }
+
+::100011 binär (Basis 2) umwandeln::
+    [html]Die Zahl 100011 binär (Basis 2) entspricht der Zahl...
+    {
+    =43 oktal (Basis 8)
+    #Richtig! Denn 2^0 + 2^1 + 2^5\= 35 und <br>$$3·8^0 + 4·8^1 \= 35$$
+    ~53 oktal (Basis 8) 
+    #Falsch, denn 2^0 + 2^1 + 2^5\= 35 und <br>3·8^0 + 5·8^1 \= 43
+    ~29 hexadezimal (Basis 16) 
+    #Falsch, denn 2^0 + 2^1 + 2^5\= 35 und <br>9·16^0 + 2·16^1 \= 41
+    ~24 hexadezimal (Basis 16) 
+    #Falsch, denn 2^0 + 2^1 + 2^5\= 35 und <br>4·16^0 + 2·16^1 \= 36
+    }
+
+::55 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 55 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =110111 binär (Basis 2)
+    #Richtig! Denn $$2^0 + 2^1 + 2^2 + 2^4 + 2^5 \= 55$$
+    ~75 oktal (Basis 8) 
+    #Falsch, denn 5·8^0 + 7·8^1 \= 61
+    ~39 hexadezimal (Basis 16) 
+    #Falsch, denn 9·16^0 + 3·16^1 \= 57
+    ~200 mit Basis 5 
+    #Falsch, denn 2·5^2 \= 50
+    }
+
+::60 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 60 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =74 oktal (Basis 8)
+    #Richtig! Denn $$4·8^0 + 7·8^1 \= 60$$
+    ~3B hexadezimal (Basis 16) 
+    #Falsch, denn B·16^0 + 3·16^1 \= 59
+    ~63 mit Basis 9 
+    #Falsch, denn 3·9^0 + 6·9^1 \= 57
+    ~2022 mit Basis 3 
+    #Falsch, denn 2·3^0 + 2·3^1 + 2·3^3 \= 62
+    }
+
+::E hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl E hexadezimal (Basis 16) entspricht der Zahl...
+    {
+    =22 mit Basis 6
+    #Richtig! Denn E·16^0\= 14 und <br>$$2·6^0 + 2·6^1 \= 14$$
+    ~20 mit Basis 6 
+    #Falsch, denn E·16^0\= 14 und <br>2·6^1 \= 12
+    ~121 mit Basis 3 
+    #Falsch, denn E·16^0\= 14 und <br>3^0 + 2·3^1 + 3^2 \= 16
+    ~33 mit Basis 6 
+    #Falsch, denn E·16^0\= 14 und <br>3·6^0 + 3·6^1 \= 21
     }
 
 ::34 dezimal (Basis 10) umwandeln::
     [html]Die Zahl 34 dezimal (Basis 10) entspricht der Zahl...
     {
-    =100010 binär (Basis 2)
-    #Richtig! Denn 2^1 + 2^5 \= 34
-    ~24 hexadezimal (Basis 16) 
-    #Falsch, denn 4·16^0 + 2·16^1 \= 36
-    ~20 hexadezimal (Basis 16) 
-    #Falsch, denn 2·16^1 \= 32
-    ~35 oktal (Basis 8) 
-    #Falsch, denn 5·8^0 + 3·8^1 \= 29
+    =202 mit Basis 4
+    #Richtig! Denn $$2·4^0 + 2·4^2 \= 34$$
+    ~47 oktal (Basis 8) 
+    #Falsch, denn 7·8^0 + 4·8^1 \= 39
+    ~37 oktal (Basis 8) 
+    #Falsch, denn 7·8^0 + 3·8^1 \= 31
+    ~23 hexadezimal (Basis 16) 
+    #Falsch, denn 3·16^0 + 2·16^1 \= 35
     }
 
-::54 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 54 dezimal (Basis 10) entspricht der Zahl...
+::100111 binär (Basis 2) umwandeln::
+    [html]Die Zahl 100111 binär (Basis 2) entspricht der Zahl...
     {
-    =110110 binär (Basis 2)
-    #Richtig! Denn 2^1 + 2^2 + 2^4 + 2^5 \= 54
-    ~56 mit Basis 9 
-    #Falsch, denn 6·9^0 + 5·9^1 \= 51
-    ~61 oktal (Basis 8) 
-    #Falsch, denn 8^0 + 6·8^1 \= 49
-    ~110111 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^4 + 2^5 \= 55
-    }
-
-::45 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 45 dezimal (Basis 10) entspricht der Zahl...
-    {
-    =2D hexadezimal (Basis 16)
-    #Richtig! Denn D·16^0 + 2·16^1 \= 45
-    ~101110 binär (Basis 2) 
-    #Falsch, denn 2^1 + 2^2 + 2^3 + 2^5 \= 46
-    ~53 oktal (Basis 8) 
-    #Falsch, denn 3·8^0 + 5·8^1 \= 43
-    ~31 hexadezimal (Basis 16) 
-    #Falsch, denn 16^0 + 3·16^1 \= 49
-    }
-
-::21 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 21 hexadezimal (Basis 16) entspricht der Zahl...
-    {
-    =100001 binär (Basis 2)
-    #Richtig! Denn 16^0 + 2·16^1\= 33 und <br>2^0 + 2^5 \= 33
-    ~11101 binär (Basis 2) 
-    #Falsch, denn 16^0 + 2·16^1\= 33 und <br>2^0 + 2^2 + 2^3 + 2^4 \= 29
-    ~11010 binär (Basis 2) 
-    #Falsch, denn 16^0 + 2·16^1\= 33 und <br>2^1 + 2^3 + 2^4 \= 26
-    ~30 dezimal (Basis 10) 
-    #Falsch, denn 16^0 + 2·16^1\= 33 und <br>3·10^1 \= 30
-    }
-
-::23 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 23 hexadezimal (Basis 16) entspricht der Zahl...
-    {
-    =38 mit Basis 9
-    #Richtig! Denn 3·16^0 + 2·16^1\= 35 und <br>8·9^0 + 3·9^1 \= 35
-    ~32 dezimal (Basis 10) 
-    #Falsch, denn 3·16^0 + 2·16^1\= 35 und <br>2·10^0 + 3·10^1 \= 32
-    ~33 dezimal (Basis 10) 
-    #Falsch, denn 3·16^0 + 2·16^1\= 35 und <br>3·10^0 + 3·10^1 \= 33
-    ~36 dezimal (Basis 10) 
-    #Falsch, denn 3·16^0 + 2·16^1\= 35 und <br>6·10^0 + 3·10^1 \= 36
-    }
-
-::30 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 30 hexadezimal (Basis 16) entspricht der Zahl...
-    {
-    =60 oktal (Basis 8)
-    #Richtig! Denn 3·16^1\= 48 und <br>6·8^1 \= 48
-    ~101111 binär (Basis 2) 
-    #Falsch, denn 3·16^1\= 48 und <br>2^0 + 2^1 + 2^2 + 2^3 + 2^5 \= 47
-    ~51 oktal (Basis 8) 
-    #Falsch, denn 3·16^1\= 48 und <br>8^0 + 5·8^1 \= 41
-    ~101011 binär (Basis 2) 
-    #Falsch, denn 3·16^1\= 48 und <br>2^0 + 2^1 + 2^3 + 2^5 \= 43
-    }
-
-::12 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 12 dezimal (Basis 10) entspricht der Zahl...
-    {
-    =1100 binär (Basis 2)
-    #Richtig! Denn 2^2 + 2^3 \= 12
-    ~31 mit Basis 5 
-    #Falsch, denn 5^0 + 3·5^1 \= 16
-    ~16 oktal (Basis 8) 
-    #Falsch, denn 6·8^0 + 8^1 \= 14
-    ~10010 binär (Basis 2) 
-    #Falsch, denn 2^1 + 2^4 \= 18
-    }
-
-::11100 binär (Basis 2) umwandeln::
-    [html]Die Zahl 11100 binär (Basis 2) entspricht der Zahl...
-    {
-    =1C hexadezimal (Basis 16)
-    #Richtig! Denn 2^2 + 2^3 + 2^4\= 28 und <br>C·16^0 + 16^1 \= 28
-    ~19 hexadezimal (Basis 16) 
-    #Falsch, denn 2^2 + 2^3 + 2^4\= 28 und <br>9·16^0 + 16^1 \= 25
-    ~43 mit Basis 6 
-    #Falsch, denn 2^2 + 2^3 + 2^4\= 28 und <br>3·6^0 + 4·6^1 \= 27
-    ~1E hexadezimal (Basis 16) 
-    #Falsch, denn 2^2 + 2^3 + 2^4\= 28 und <br>E·16^0 + 16^1 \= 30
-    }
-
-::44 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 44 dezimal (Basis 10) entspricht der Zahl...
-    {
-    =101100 binär (Basis 2)
-    #Richtig! Denn 2^2 + 2^3 + 2^5 \= 44
-    ~56 mit Basis 7 
-    #Falsch, denn 6·7^0 + 5·7^1 \= 41
-    ~32 hexadezimal (Basis 16) 
-    #Falsch, denn 2·16^0 + 3·16^1 \= 50
-    ~46 oktal (Basis 8) 
-    #Falsch, denn 6·8^0 + 4·8^1 \= 38
+    =39 dezimal (Basis 10)
+    #Richtig! Denn 2^0 + 2^1 + 2^2 + 2^5\= 39 und <br>$$9·10^0 + 3·10^1 \= 39$$
+    ~1022 mit Basis 3 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^5\= 39 und <br>2·3^0 + 2·3^1 + 3^3 \= 35
+    ~1112 mit Basis 3 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^5\= 39 und <br>2·3^0 + 3^1 + 3^2 + 3^3 \= 41
+    ~50 oktal (Basis 8) 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^5\= 39 und <br>5·8^1 \= 40
     }
 
 ::53 dezimal (Basis 10) umwandeln::
     [html]Die Zahl 53 dezimal (Basis 10) entspricht der Zahl...
     {
-    =35 hexadezimal (Basis 16)
-    #Richtig! Denn 5·16^0 + 3·16^1 \= 53
-    ~211 mit Basis 5 
-    #Falsch, denn 5^0 + 5^1 + 2·5^2 \= 56
-    ~37 hexadezimal (Basis 16) 
-    #Falsch, denn 7·16^0 + 3·16^1 \= 55
-    ~60 oktal (Basis 8) 
-    #Falsch, denn 6·8^1 \= 48
+    =110101 binär (Basis 2)
+    #Richtig! Denn $$2^0 + 2^2 + 2^4 + 2^5 \= 53$$
+    ~34 hexadezimal (Basis 16) 
+    #Falsch, denn 4·16^0 + 3·16^1 \= 52
+    ~36 hexadezimal (Basis 16) 
+    #Falsch, denn 6·16^0 + 3·16^1 \= 54
+    ~110011 binär (Basis 2) 
+    #Falsch, denn 2^0 + 2^1 + 2^4 + 2^5 \= 51
     }
 
-::15 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 15 hexadezimal (Basis 16) entspricht der Zahl...
+::2C hexadezimal (Basis 16) umwandeln::
+    [html]Die Zahl 2C hexadezimal (Basis 16) entspricht der Zahl...
     {
-    =21 dezimal (Basis 10)
-    #Richtig! Denn 5·16^0 + 16^1\= 21 und <br>10^0 + 2·10^1 \= 21
-    ~11000 binär (Basis 2) 
-    #Falsch, denn 5·16^0 + 16^1\= 21 und <br>2^3 + 2^4 \= 24
-    ~17 dezimal (Basis 10) 
-    #Falsch, denn 5·16^0 + 16^1\= 21 und <br>7·10^0 + 10^1 \= 17
-    ~12 dezimal (Basis 10) 
-    #Falsch, denn 5·16^0 + 16^1\= 21 und <br>2·10^0 + 10^1 \= 12
+    =1122 mit Basis 3
+    #Richtig! Denn C·16^0 + 2·16^1\= 44 und <br>$$2·3^0 + 2·3^1 + 3^2 + 3^3 \= 44$$
+    ~53 dezimal (Basis 10) 
+    #Falsch, denn C·16^0 + 2·16^1\= 44 und <br>3·10^0 + 5·10^1 \= 53
+    ~40 dezimal (Basis 10) 
+    #Falsch, denn C·16^0 + 2·16^1\= 44 und <br>4·10^1 \= 40
+    ~101011 binär (Basis 2) 
+    #Falsch, denn C·16^0 + 2·16^1\= 44 und <br>2^0 + 2^1 + 2^3 + 2^5 \= 43
+    }
+
+::56 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 56 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =70 oktal (Basis 8)
+    #Richtig! Denn $$7·8^1 \= 56$$
+    ~31 hexadezimal (Basis 16) 
+    #Falsch, denn 16^0 + 3·16^1 \= 49
+    ~3A hexadezimal (Basis 16) 
+    #Falsch, denn A·16^0 + 3·16^1 \= 58
+    ~103 mit Basis 7 
+    #Falsch, denn 3·7^0 + 7^2 \= 52
+    }
+
+::13 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 13 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =111 mit Basis 3
+    #Richtig! Denn $$3^0 + 3^1 + 3^2 \= 13$$
+    ~12 oktal (Basis 8) 
+    #Falsch, denn 2·8^0 + 8^1 \= 10
+    ~22 mit Basis 7 
+    #Falsch, denn 2·7^0 + 2·7^1 \= 16
+    ~1111 binär (Basis 2) 
+    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^3 \= 15
+    }
+
+::33 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 33 dezimal (Basis 10) entspricht der Zahl...
+    {
+    =41 oktal (Basis 8)
+    #Richtig! Denn $$8^0 + 4·8^1 \= 33$$
+    ~1102 mit Basis 3 
+    #Falsch, denn 2·3^0 + 3^2 + 3^3 \= 38
+    ~22 hexadezimal (Basis 16) 
+    #Falsch, denn 2·16^0 + 2·16^1 \= 34
+    ~11011 binär (Basis 2) 
+    #Falsch, denn 2^0 + 2^1 + 2^3 + 2^4 \= 27
     }
 
 ::49 dezimal (Basis 10) umwandeln::
     [html]Die Zahl 49 dezimal (Basis 10) entspricht der Zahl...
     {
     =31 hexadezimal (Basis 16)
-    #Richtig! Denn 16^0 + 3·16^1 \= 49
-    ~2F hexadezimal (Basis 16) 
-    #Falsch, denn F·16^0 + 2·16^1 \= 47
-    ~62 oktal (Basis 8) 
-    #Falsch, denn 2·8^0 + 6·8^1 \= 50
-    ~140 mit Basis 5 
-    #Falsch, denn 4·5^1 + 5^2 \= 45
+    #Richtig! Denn $$16^0 + 3·16^1 \= 49$$
+    ~57 oktal (Basis 8) 
+    #Falsch, denn 7·8^0 + 5·8^1 \= 47
+    ~30 hexadezimal (Basis 16) 
+    #Falsch, denn 3·16^1 \= 48
+    ~3C hexadezimal (Basis 16) 
+    #Falsch, denn C·16^0 + 3·16^1 \= 60
     }
 
-::16 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 16 hexadezimal (Basis 16) entspricht der Zahl...
+::21 oktal (Basis 8) umwandeln::
+    [html]Die Zahl 21 oktal (Basis 8) entspricht der Zahl...
     {
-    =26 oktal (Basis 8)
-    #Richtig! Denn 6·16^0 + 16^1\= 22 und <br>6·8^0 + 2·8^1 \= 22
-    ~23 oktal (Basis 8) 
-    #Falsch, denn 6·16^0 + 16^1\= 22 und <br>3·8^0 + 2·8^1 \= 19
-    ~25 oktal (Basis 8) 
-    #Falsch, denn 6·16^0 + 16^1\= 22 und <br>5·8^0 + 2·8^1 \= 21
-    ~43 mit Basis 6 
-    #Falsch, denn 6·16^0 + 16^1\= 22 und <br>3·6^0 + 4·6^1 \= 27
+    =17 dezimal (Basis 10)
+    #Richtig! Denn 8^0 + 2·8^1\= 17 und <br>$$7·10^0 + 10^1 \= 17$$
+    ~10010 binär (Basis 2) 
+    #Falsch, denn 8^0 + 2·8^1\= 17 und <br>2^1 + 2^4 \= 18
+    ~19 dezimal (Basis 10) 
+    #Falsch, denn 8^0 + 2·8^1\= 17 und <br>9·10^0 + 10^1 \= 19
+    ~44 mit Basis 5 
+    #Falsch, denn 8^0 + 2·8^1\= 17 und <br>4·5^0 + 4·5^1 \= 24
     }
 
-::38 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 38 dezimal (Basis 10) entspricht der Zahl...
+::24 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 24 dezimal (Basis 10) entspricht der Zahl...
     {
-    =46 oktal (Basis 8)
-    #Richtig! Denn 6·8^0 + 4·8^1 \= 38
-    ~1121 mit Basis 3 
-    #Falsch, denn 3^0 + 2·3^1 + 3^2 + 3^3 \= 43
-    ~101101 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^2 + 2^3 + 2^5 \= 45
-    ~24 hexadezimal (Basis 16) 
-    #Falsch, denn 4·16^0 + 2·16^1 \= 36
+    =30 oktal (Basis 8)
+    #Richtig! Denn $$3·8^1 \= 24$$
+    ~19 hexadezimal (Basis 16) 
+    #Falsch, denn 9·16^0 + 16^1 \= 25
+    ~17 hexadezimal (Basis 16) 
+    #Falsch, denn 7·16^0 + 16^1 \= 23
+    ~41 oktal (Basis 8) 
+    #Falsch, denn 8^0 + 4·8^1 \= 33
     }
 
-::29 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 29 dezimal (Basis 10) entspricht der Zahl...
+::41 dezimal (Basis 10) umwandeln::
+    [html]Die Zahl 41 dezimal (Basis 10) entspricht der Zahl...
     {
-    =35 oktal (Basis 8)
-    #Richtig! Denn 5·8^0 + 3·8^1 \= 29
-    ~10111 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^1 + 2^2 + 2^4 \= 23
-    ~1A hexadezimal (Basis 16) 
-    #Falsch, denn A·16^0 + 16^1 \= 26
-    ~33 oktal (Basis 8) 
-    #Falsch, denn 3·8^0 + 3·8^1 \= 27
-    }
-
-::34 hexadezimal (Basis 16) umwandeln::
-    [html]Die Zahl 34 hexadezimal (Basis 16) entspricht der Zahl...
-    {
-    =103 mit Basis 7
-    #Richtig! Denn 4·16^0 + 3·16^1\= 52 und <br>3·7^0 + 7^2 \= 52
-    ~65 oktal (Basis 8) 
-    #Falsch, denn 4·16^0 + 3·16^1\= 52 und <br>5·8^0 + 6·8^1 \= 53
-    ~56 dezimal (Basis 10) 
-    #Falsch, denn 4·16^0 + 3·16^1\= 52 und <br>6·10^0 + 5·10^1 \= 56
-    ~73 oktal (Basis 8) 
-    #Falsch, denn 4·16^0 + 3·16^1\= 52 und <br>3·8^0 + 7·8^1 \= 59
-    }
-
-::27 dezimal (Basis 10) umwandeln::
-    [html]Die Zahl 27 dezimal (Basis 10) entspricht der Zahl...
-    {
-    =1B hexadezimal (Basis 16)
-    #Richtig! Denn B·16^0 + 16^1 \= 27
-    ~11101 binär (Basis 2) 
-    #Falsch, denn 2^0 + 2^2 + 2^3 + 2^4 \= 29
-    ~42 oktal (Basis 8) 
-    #Falsch, denn 2·8^0 + 4·8^1 \= 34
-    ~37 oktal (Basis 8) 
-    #Falsch, denn 7·8^0 + 3·8^1 \= 31
+    =29 hexadezimal (Basis 16)
+    #Richtig! Denn $$9·16^0 + 2·16^1 \= 41$$
+    ~43 mit Basis 9 
+    #Falsch, denn 3·9^0 + 4·9^1 \= 39
+    ~101010 binär (Basis 2) 
+    #Falsch, denn 2^1 + 2^3 + 2^5 \= 42
+    ~2C hexadezimal (Basis 16) 
+    #Falsch, denn C·16^0 + 2·16^1 \= 44
     }
 

@@ -13,7 +13,7 @@ binary8bit = lambda i : width(nary(i,2),8)
 bin_str = lambda n:'{0:08b}'.format(n)
 
 
-def bin2dec(count=20):
+def bin2dec(count=50):
   ############################################################
   #### bin2dec: Umwandeln von Binär in Dezimalzahlen
   ############################################################
@@ -30,17 +30,17 @@ def bin2dec(count=20):
     }""")
 
     # Zahlenraum aus dem Aufgaben generiert werden
-    pop = list(range(1,32))+[64,128,255]
+    pop = list(range(1,64))+[128,255]
 
     # Generiere 20 Aufgaben
     for t in sample(pop,count):
       f=biased_sample(pop,3,t)
       #f=triangular_sample(pop,3,t,remove_center=True, log_spread=True)
-      exp=explain(t,2)+f' = {t}'
+      exp="$$"+explain(t,2)+f' \= {t}$$'
       out.write(tbin2dec.substitute(bin=bin_str(t), t=t, f1=f[0], f2=f[1], f3=f[2], t_exp='Richtig! denn '+exp, f_exp='Nein, rechne '+exp))
       out.write('\n\n')
 
-def dec2bin(count=20):
+def dec2bin(count=50):
   ############################################################
   #### dec2bin: Umwandeln von Dezimal in Binärzahlen
   ############################################################
@@ -57,17 +57,17 @@ def dec2bin(count=20):
     #$f_exp
     }""")
     # Zahlenraum aus dem Aufgaben generiert werden
-    pop = list(range(1,32))+[64,128,255]
-    # Generiere 20 Aufgaben    
+    pop = list(range(1,64))+[128,255]
+    # Generiere count Aufgaben    
     for t in sample(pop,count):
       f=biased_sample(pop,3,t)
       #f=triangular_sample(pop,3,t,remove_center=True, log_spread=True)
-      exp=explain(t,2)+f' = {t}'
+      exp="$$"+explain(t,2)+f' \= {t}$$'
       f=list(map(bin_str,f))
       out.write(tdec2bin.substitute(dec=t, t=bin_str(t), f1=f[0], f2=f[1], f3=f[2], t_exp='Richtig! denn '+exp, f_exp=f'Schreibe {t} als Summe von Zweierpotenzen:'+exp))
       out.write('\n\n')
 
-def hex2bin(count=20):
+def hex2bin(count=50):
   ############################################################
   #### hex2bin: Umwandeln von Hexadezimal in Binärzahlen
   ############################################################
@@ -131,7 +131,7 @@ def binaddition(count=30):
       out.write(tbinadd.substitute(t=bin_str(t), a=bin_str(a), b=bin_str(b)))
 
 
-def complement(count=20):
+def complement(count=50):
   ############################################################
   #### complement: negative Zahlen als Zweierkomplement
   ############################################################
@@ -161,7 +161,7 @@ def complement(count=20):
 
 
 
-def multibase(count=20):
+def multibase(count=50):
   ###########################################################
   #### multibase: Verschiedene Zahlensysteme
   ############################################################
@@ -200,7 +200,7 @@ def multibase(count=20):
       explain_question='' if question_base==10 else explain(n,question_base)+f'\= {n} und <br>'
       true_base=number_bases[-1]
       true_answer=format_number(n,true_base)
-      texp=f"Richtig! Denn {explain_question+explain(n,true_base)} \= {n}"
+      texp=f"Richtig! Denn {explain_question+'$$'+explain(n,true_base)} \= {n}$$"
       false_answers=list()
       fexp=list()
       for n,b in zip(false_numbers,number_bases):
@@ -217,4 +217,9 @@ def multibase(count=20):
               'f2exp':fexp[2]}
       out.write(tmultibase.substitute(**values))
 
-multibase(30)
+bin2dec(40)
+multibase(40)
+hex2bin(40)
+#binaddition(40)
+complement(40)
+dec2bin(40)
